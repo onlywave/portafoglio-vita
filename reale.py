@@ -62,7 +62,10 @@ def storia(cands: list[str], start: str) -> tuple[pd.Series, str]:
             continue
         if not h.empty:
             h.index = pd.DatetimeIndex(h.index).tz_localize(None).normalize()
-            s = h["Close"].astype(float)
+            # dropna: una barra senza prezzo non e' una chiusura (vedi «ultima chiusura» in main)
+            s = h["Close"].astype(float).dropna()
+            if s.empty:
+                continue
             s = s[~s.index.duplicated(keep="last")]
             # solo sedute chiuse: la seduta in corso la gestisce intraday.py.
             # Prima delle 21:15 UTC (chiusura USA 21:00 UTC) la barra di oggi e' parziale.
@@ -73,6 +76,34 @@ def storia(cands: list[str], start: str) -> tuple[pd.Series, str]:
                 s = s / 100.0
             return s, sym
     raise SystemExit(f"nessun dato per {cands}")
+
+
+def taglia_ultima_chiusura(P: pd.DataFrame, titoli: dict, cambi: dict):
+    """Toglie da P le ultime righe che non sono chiusure vere.
+
+    P        prezzi in CHF gia' allineati (con ffill) su tutte le linee
+    titoli   serie in valuta locale di linee e benchmark, senza buchi (dropna)
+    cambi    serie dei cambi realmente usati
+
+    Restituisce (P tagliato, ultima data valida, None) se non c'era nulla da togliere,
+    altrimenti al posto di None un dizionario con le fonti rimaste indietro e, sotto
+    «_attesa», la data che la pagina avrebbe mostrato.
+    """
+    attesa = P.index[-1]
+    serie = {**titoli, **cambi}
+    limite = min(s.index[-1] for s in serie.values())
+    # Tutti i titoli fermi insieme, al centesimo, sull'ultimo giorno: non e' una seduta,
+    # e' un dato non ancora pubblicato che la fonte ha riempito con la chiusura prima.
+    fino = {k: s[s.index <= limite] for k, s in titoli.items()}
+    fermi = all(len(s) >= 2 and s.index[-1] == limite and s.iloc[-1] == s.iloc[-2] for s in fino.values())
+    if fermi and (P.index < limite).any():
+        limite = P.index[P.index < limite][-1]
+    P = P[P.index <= limite]
+    if P.index[-1] >= attesa:
+        return P, P.index[-1], None
+    indietro = {k: s.index[-1] for k, s in serie.items() if s.index[-1] < attesa}
+    indietro["_attesa"] = attesa.strftime("%Y-%m-%d")
+    return P, P.index[-1], indietro
 
 
 def fx_serie(ccy: str, start: str) -> pd.Series:
@@ -166,12 +197,28 @@ def main(out_dir: str) -> None:
     P = pd.DataFrame(prezzi).sort_index().ffill()
     P = P[P.index.dayofweek < 5]
 
-    bench = {}
+    bench, bench_loc, valute = {}, {}, {l["ccy"] for l in lines}
     for nome, b in BENCH.items():
         s, sym = storia(b["yf"], start)
         ccy = b["ccy"][b["yf"].index(sym)]
         bench[nome] = in_chf(s, ccy)
+        bench_loc[nome] = s
+        valute.add(ccy)
         fonti[nome] = sym
+
+    # ---------------------------------------- ultima chiusura: solo se e' vera
+    # ffill() va bene dentro la serie (festivo di una sola borsa), ma sull'ULTIMA riga
+    # riporta in avanti la chiusura precedente sotto la data nuova. E' successo con i
+    # giri notturni, quando Yahoo non dava ancora la chiusura: pagina indietro di una
+    # seduta e «ultima seduta 0,00%». L'ultima riga vale solo se ogni linea, ogni
+    # benchmark e ogni cambio usato hanno un prezzo proprio di quel giorno.
+    P, limite, indietro = taglia_ultima_chiusura(
+        P, {**locali, **bench_loc}, {c: f for c, f in (("USD/CHF", usdchf), ("EUR/CHF", eurchf)) if c[:3] in valute})
+    if indietro is not None:
+        attesa = indietro.pop("_attesa")
+        chi = ", ".join(sorted(indietro)) or "tutte le fonti ferme alla seduta precedente"
+        note.append(f"Chiusura del {dIT(attesa)} non ancora disponibile ({chi}): dati al {dIT(limite.strftime('%Y-%m-%d'))}.")
+        print("ATTENZIONE: chiusura del", attesa, "non disponibile per", chi, "| asof resta", limite.date())
     B = pd.DataFrame(bench).reindex(P.index.union(pd.DataFrame(bench).index)).ffill().reindex(P.index)
 
     # --------------------------------------------------------- posizioni (unita')
@@ -511,7 +558,18 @@ def main(out_dir: str) -> None:
                       "dell'e-banking; carichi netti da contabile (tassa di bollo inclusa), fiscalità esclusa. Le performance passate non sono indicative di quelle future.",
     }
     Path(out_dir).mkdir(parents=True, exist_ok=True)
-    (Path(out_dir) / "vita5m_reale.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
+    f_out = Path(out_dir) / "vita5m_reale.json"
+    # Un giro che arriva a una data piu' vecchia non deve sostituire un file piu' recente
+    # (il cron notturno dopo il giro serale): resta quello gia' pubblicato.
+    if f_out.exists():
+        try:
+            gia = json.loads(f_out.read_text()).get("asof") or ""
+        except Exception:  # noqa: BLE001
+            gia = ""
+        if gia > out["asof"]:
+            print("NON scritto vita5m_reale.json: gia' pubblicato asof", gia, "| questo giro arriva solo a", out["asof"])
+            return
+    f_out.write_text(json.dumps(out, ensure_ascii=False, indent=1))
     print("scritto vita5m_reale.json | asof", out["asof"], "| TWR", out["live"]["rend_twr_pct"],
           "| investito", out["programma_investito_pct"], "% del programma")
 

@@ -7,7 +7,15 @@ name: aggiorna-dati
 # cambia la composizione alla fonte (Google Finance, Quantistik).
 on:
   schedule:
+    # GitHub ritarda (6-12 ore) o salta i cron programmati: tra il 25.11 e l'1.12 il giro
+    # delle 21:37 e' partito alle 03:30-04:30 o alle 10:09 del giorno dopo, e quello di
+    # venerdi' 28.11 non e' partito affatto. Piu' slot sfalsati: il primo che parte
+    # pubblica, i successivi trovano gli stessi dati (reale.py non scrive mai un asof
+    # piu' vecchio di quello gia' pubblicato).
     - cron: "37 21 * * 1-5"   # lun-ven 21:37 UTC, dopo la chiusura USA (solo sedute chiuse)
+    - cron: "13 23 * * 1-5"   # recupero serale
+    - cron: "41 2 * * 2-6"    # recupero notturno (sabato incluso, per la chiusura del venerdi')
+    - cron: "23 6 * * 2-6"    # ultimo recupero prima dell'apertura europea
   workflow_dispatch:
 
 permissions:

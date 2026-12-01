@@ -93,19 +93,19 @@
    "id": "T1",
    "data": "2026-11-23",
    "stato": "eseguita",
-   "nota": "6 linee su 6. 23.11: 5 linee (FWRA scaduto). 24.11 completamento consulente: FWRA 6.801 a CHF 7,33 (14:13), IWMO +46 a USD 96,6525 (13:30), spot USD 1.000 a 0,8416; WORLD 249 (T1-09) eseguito a 3,563 per errore e stornato (25.11); WORLD 249 (T1-10) a 3,5175 valido. Riconciliazione 23.11 al centesimo; completamento 24.11 da contabile"
+   "nota": "6 linee su 6. 23.11: 5 linee (FWRA scaduto). 24.11 completamento consulente: FWRA 6.801 a CHF 7,33 (14:13), IWMO +46 a USD 96,6525 (13:30), spot USD 1.000 a 0,8416; WORLD 249 (T1-09) eseguito a 3,563 il 24.11: doppione, storno deciso il 25.11 ma NON eseguito in banca (al 01.12 ancora in deposito); WORLD 249 (T1-10) a 3,5175 valido. Riconciliazione 23.11 al centesimo; completamento 24.11 da contabile"
   },
   {
    "id": "T2",
-   "data": null,
-   "stato": "prevista",
-   "nota": "da eseguire: circa 2/3 del programma residui, liquidità già sul conto"
+   "data": "2026-12-01",
+   "stato": "eseguita",
+   "nota": "6 linee su 6 il 01.12.2026 10:42-10:52 (consulente): WORLD 67.140 a 3,679 · IWMO 2.917 a USD 100,12 · EIMI 4.569 a USD 49,3809 · ZGLD 238 a 907,4181 · FWRA 6.455 a 7,6011 · EMVL 632 a USD 90,17; spot USD 600.000 a 0,8411 (valuta 03.12). Lordo equivalente CHF 995.384; netti da contabile"
   },
   {
    "id": "T3",
    "data": null,
    "stato": "prevista",
-   "nota": "completa il programma"
+   "nota": "completa il programma: residuo stimato CHF ~988.000 + USD ~24.700 dopo regolamento T2"
   }
  ],
  "acquisti": [
@@ -180,6 +180,16 @@
    "prezzo_eseguito": 96.6525
   },
   {
+   "rif": "T1-09",
+   "data": "2026-11-24",
+   "ticker": "WORLD",
+   "prezzo": 3.5683445,
+   "fx_chf": 1,
+   "quota": 0.0002961726,
+   "stato": "Eseguito 24.11 13:28 (email banca 25.11). Doppione di T1-10: lo storno deciso il 25.11 NON è stato eseguito dalla banca (estratto di deposito 01.12: WORLD 137.595) → reinserito per allineare il report al conto reale. Netto STIMA bollo 0,15%",
+   "prezzo_eseguito": 3.563
+  },
+  {
    "rif": "T1-10",
    "data": "2026-11-25",
    "ticker": "WORLD",
@@ -188,6 +198,66 @@
    "quota": 0.0002923904,
    "stato": "STIMA da notifica email Raiffeisen (25.11.2026): lordo eseguito + bollo 0,15% stimato; addebito netto da riconciliare con contabile — ordine valido; il doppione T1-09 del 24.11 è stornato (decisione Emanuele 25.11.2026)",
    "prezzo_eseguito": 3.5175
+  },
+  {
+   "rif": "T2-01",
+   "data": "2026-12-01",
+   "ticker": "WORLD",
+   "prezzo": 3.6845185,
+   "fx_chf": 1,
+   "quota": 0.082459524,
+   "stato": "STIMA da registro ordini e-banking (01.12.2026 ~11:15, ordini registrati dal consulente): lordo eseguito + bollo stimato; addebito netto da riconciliare con contabile (valuta 03.12)",
+   "prezzo_eseguito": 3.679
+  },
+  {
+   "rif": "T2-02",
+   "data": "2026-12-01",
+   "ticker": "IWMO",
+   "prezzo": 100.27018,
+   "fx_chf": 0.8411,
+   "quota": 0.0820039179,
+   "stato": "STIMA da registro ordini e-banking (01.12.2026 ~11:15, ordini registrati dal consulente): lordo eseguito + bollo stimato; addebito netto da riconciliare con contabile (valuta 03.12); USD da spot T2-FX-01 USD 600.000 a 0,8411",
+   "prezzo_eseguito": 100.12
+  },
+  {
+   "rif": "T2-03",
+   "data": "2026-12-01",
+   "ticker": "EIMI",
+   "prezzo": 49.45497135,
+   "fx_chf": 0.8411,
+   "quota": 0.0633515859,
+   "stato": "STIMA da registro ordini e-banking (01.12.2026 ~11:15, ordini registrati dal consulente): lordo eseguito + bollo stimato; addebito netto da riconciliare con contabile (valuta 03.12); USD da spot T2-FX-01 USD 600.000 a 0,8411",
+   "prezzo_eseguito": 49.3809
+  },
+  {
+   "rif": "T2-04",
+   "data": "2026-12-01",
+   "ticker": "ZGLD",
+   "prezzo": 908.09866358,
+   "fx_chf": 1,
+   "quota": 0.072042494,
+   "stato": "STIMA da registro ordini e-banking (01.12.2026 ~11:15, ordini registrati dal consulente): lordo eseguito + bollo stimato; addebito netto da riconciliare con contabile (valuta 03.12)",
+   "prezzo_eseguito": 907.4181
+  },
+  {
+   "rif": "T2-05",
+   "data": "2026-12-01",
+   "ticker": "FWRA",
+   "prezzo": 7.61250165,
+   "fx_chf": 1,
+   "quota": 0.0163795661,
+   "stato": "STIMA da registro ordini e-banking (01.12.2026 ~11:15, ordini registrati dal consulente): lordo eseguito + bollo stimato; addebito netto da riconciliare con contabile (valuta 03.12)",
+   "prezzo_eseguito": 7.6011
+  },
+  {
+   "rif": "T2-06",
+   "data": "2026-12-01",
+   "ticker": "EMVL",
+   "prezzo": 90.305255,
+   "fx_chf": 0.8411,
+   "quota": 0.0160013447,
+   "stato": "STIMA da registro ordini e-banking (01.12.2026 ~11:15, ordini registrati dal consulente): lordo eseguito + bollo stimato; addebito netto da riconciliare con contabile (valuta 03.12); USD da spot T2-FX-01 USD 600.000 a 0,8411",
+   "prezzo_eseguito": 90.17
   }
  ],
  "costi_tranche": [
@@ -262,22 +332,40 @@
    "data": null
   },
   {
-   "voce": "WORLD 249 quote T1-09 (24.11, CHF 3,563): doppione STORNATO per decisione di Emanuele (25.11); contabile di storno da verificare",
-   "fonte": "Notifica email Raiffeisen e-banking",
+   "voce": "WORLD 249 quote T1-09 (24.11, CHF 3,563): storno deciso il 25.11 NON eseguito dalla banca; posizione reale WORLD 137.595 (inclusi T1-09 e T1-10) — sollecitare storno al consulente",
+   "fonte": "Estratto di deposito «ETF» e-banking 01.12.2026",
    "stato": "DA VERIFICARE",
-   "data": "2026-11-25"
+   "data": "2026-12-01"
   },
   {
-   "voce": "Eseguiti T2",
-   "fonte": "Registro ordini e-banking",
-   "stato": "IN ATTESA",
-   "data": null
+   "voce": "Eseguiti T2: 6 ordini, 17 fill, quantità e prezzi (IWMO 10 fill tutti a 100,12)",
+   "fonte": "Registro ordini e-banking + notifiche email",
+   "stato": "OK",
+   "data": "2026-12-01"
   },
   {
-   "voce": "WORLD 249 quote T1-10 (25.11, CHF 3,5175): ordine valido; WORLD totale 70.206 quote",
+   "voce": "WORLD 249 quote T1-10 (25.11, CHF 3,5175): ordine valido; WORLD totale 137.595 quote dopo T2",
    "fonte": "E-banking / consulente / contabili",
    "stato": "OK",
-   "data": "2026-11-25"
+   "data": "2026-12-01"
+  },
+  {
+   "voce": "Spot T2-FX-01 USD 600.000 a 0,8411 (CHF 504.660), valuta 03.12",
+   "fonte": "Registro ordini divise e-banking",
+   "stato": "OK",
+   "data": "2026-12-01"
+  },
+  {
+   "voce": "Posizioni post-T2 = estratto di deposito «ETF» (WORLD 137.595 · IWMO 5.982 · EIMI 9.738 · ZGLD 444 · FWRA 13.256 · EMVL 1.337)",
+   "fonte": "Estratto di deposito e-banking 01.12 ~11:15",
+   "stato": "OK",
+   "data": "2026-12-01"
+  },
+  {
+   "voce": "Addebiti netti T2 e saldi conti di compensazione dopo valuta 03.12 (attesi CHF ~988.379, USD ~24.712)",
+   "fonte": "Contabili / estratti conti di compensazione",
+   "stato": "DA VERIFICARE",
+   "data": null
   }
  ],
  "marche_banca": [
@@ -295,6 +383,22 @@
    "usdchf": 0.8393,
    "nota": "Corsi esposti dalla banca in valuta di quotazione; USD/CHF implicito nel controvalore della banca. Liquidità del programma = saldi dei conti di compensazione CHF e USD del deposito alla stessa ora.",
    "liquidita_quota": 0.6871077684
+  },
+  {
+   "data": "2026-12-01",
+   "ora": "11:15",
+   "fonte": "e-banking Raiffeisen, estratto di deposito «ETF» (post T2)",
+   "prezzi": {
+    "WORLD": 3.68,
+    "IWMO": 99.47,
+    "EIMI": 48.89,
+    "ZGLD": 906.0,
+    "FWRA": 7.6,
+    "EMVL": 88.94
+   },
+   "usdchf": 0.83895,
+   "nota": "Valore deposito CHF 2.007.738,64 (prezzo d'acquisto banca CHF 1.987.713,51). USD/CHF implicito nel controvalore. Liquidità = saldi ATTESI dopo il regolamento T2 del 03.12 (CHF 988.378,87 + USD 24.711,73): a 11:15 i conti mostravano ancora CHF 2.005.683,62 e USD 232,53 perché gli addebiti T2 non erano contabilizzati.",
+   "liquidita_quota": 0.3363702586
   }
  ],
  "studi": {

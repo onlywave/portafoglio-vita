@@ -747,7 +747,7 @@
   ],
   [
    "2026-12-11",
-   181.27
+   182.89
   ]
  ],
  "base_currency": "EUR",
@@ -757,12 +757,12 @@
  "methodology": "Portafoglio a proporzioni costanti: 5 ETF UCITS ad accumulazione, base EUR, avviato il 26/06/2023 con un apporto unico di 1.000.000 EUR e pesi obiettivo 30% emergenti value, 22,5% mondo sviluppato, 22,5% momentum sviluppati, 20% oro fisico, 5% mondo intero. Ribilanciamento trimestrale il 26 di marzo, giugno, settembre e dicembre: 85 operazioni in 14 date, interamente autofinanziate (cassa residua 0,00 EUR) e senza alcun apporto o prelievo dopo l'avvio. Le quantita' giornaliere sono ricostruite dal registro movimenti esportato da Quantistik (portafoglio 175788332, export del 29/10/2026, sha256 2ed96123cb45); i prezzi EOD sono di fonte pubblica (Yahoo Finance) sulle linee di quotazione effettivamente detenute — ZGLD.SW, EMVL.L, IWMO.SW, IWDA.AS, FWRA.MI — convertiti in EUR ai cambi del giorno. A differenza dei due portafogli VITA questo NON e' buy & hold: i pesi tornano agli obiettivi ogni trimestre, quindi il confronto misura anche l'effetto del ribilanciamento e, essendo la base EUR e non CHF, l'effetto cambio.",
  "capitale_iniziale": 1000000.0,
  "metrics": {
-  "perf_total_pct": 90.48,
-  "cagr_pct": 20.45,
-  "vol_ann_pct": 14.48,
-  "sharpe": 1.33,
-  "sortino": 1.23,
-  "calmar": 1.24,
+  "perf_total_pct": 92.1,
+  "cagr_pct": 20.74,
+  "vol_ann_pct": 14.47,
+  "sharpe": 1.35,
+  "sortino": 1.25,
+  "calmar": 1.25,
   "max_dd_pct": -16.55,
   "var95_1d_hist_pct": 1.27,
   "var95_1w_pct": 3.35,
@@ -775,14 +775,14 @@
   "worst_month_pct": -7.33,
   "var95_1m_hist_pct": 4.41,
   "cvar95_1m_hist_pct": 5.44,
-  "skew_monthly": -0.32,
-  "kurtosis_monthly": -0.16,
+  "skew_monthly": -0.33,
+  "kurtosis_monthly": -0.1,
   "rolling12_median_pct": 25.0,
   "rolling12_min_pct": 9.9,
   "rolling12_max_pct": 45.2,
   "rolling12_positive_pct": 100.0,
   "rolling12_n": 31,
-  "nav_last": 1904764.0
+  "nav_last": 1921037.0
  },
  "analitica": {
   "campione": {
@@ -797,10 +797,10 @@
    "n_prove_dsr": 6
   },
   "rendimento": {
-   "totale_pct": 90.48,
-   "cagr_pct": 20.45,
-   "media_ann_aritmetica_pct": 19.3,
-   "media_ann_geometrica_pct": 20.45,
+   "totale_pct": 92.1,
+   "cagr_pct": 20.74,
+   "media_ann_aritmetica_pct": 19.54,
+   "media_ann_geometrica_pct": 20.74,
    "miglior_giorno_pct": 4.31,
    "peggior_giorno_pct": -5.61,
    "miglior_settimana_pct": 4.1,
@@ -808,7 +808,7 @@
    "miglior_mese_pct": 8.61,
    "peggior_mese_pct": -7.33,
    "miglior_trimestre_pct": 17.99,
-   "peggior_trimestre_pct": -9.2,
+   "peggior_trimestre_pct": -8.42,
    "giorni_positivi_pct": 57.98,
    "settimane_positive_pct": 67.22,
    "mesi_positivi_pct": 71.43,
@@ -817,75 +817,75 @@
    "perdita_media_giorno_pct": -0.68,
    "rapporto_vincite_perdite": 0.92,
    "profit_factor": 1.27,
-   "gain_to_pain_mensile": 1.96,
-   "expectancy_giorno_pct": 0.0766,
+   "gain_to_pain_mensile": 2.04,
+   "expectancy_giorno_pct": 0.0775,
    "serie_positiva_max_gg": 8,
    "serie_negativa_max_gg": 7
   },
   "rischio": {
-   "vol_ann_giornaliera_pct": 14.48,
-   "vol_ann_settimanale_pct": 13.29,
-   "vol_ann_mensile_pct": 12.35,
-   "vol_ewma_corrente_pct": 27.68,
-   "vol_30gg_corrente_pct": 30.74,
-   "vol_90gg_corrente_pct": 21.29,
-   "downside_deviation_pct": 15.67,
-   "semivarianza_ann_pct": 2.4563,
+   "vol_ann_giornaliera_pct": 14.47,
+   "vol_ann_settimanale_pct": 13.23,
+   "vol_ann_mensile_pct": 12.3,
+   "vol_ewma_corrente_pct": 27.41,
+   "vol_30gg_corrente_pct": 30.63,
+   "vol_90gg_corrente_pct": 21.24,
+   "downside_deviation_pct": 15.65,
+   "semivarianza_ann_pct": 2.4497,
    "max_drawdown_pct": -16.55,
    "max_dd_data": "2025-04-09",
    "ulcer_index_pct": 3.63,
    "pain_index_pct": 2.24,
    "var95_1g_hist_pct": 1.27,
    "var95_1g_param_pct": 1.42,
-   "var95_1g_cornish_fisher_pct": 1.2,
+   "var95_1g_cornish_fisher_pct": 1.19,
    "cvar95_1g_pct": 2.2,
    "var99_1g_hist_pct": 2.79,
-   "var99_1g_param_pct": 2.05,
+   "var99_1g_param_pct": 2.04,
    "var99_1g_cornish_fisher_pct": 2.54,
    "cvar99_1g_pct": 3.65,
    "var95_1sett_pct": 3.35,
    "var95_1mese_pct": 6.87,
-   "var95_1anno_pct": 23.81,
+   "var95_1anno_pct": 23.8,
    "var99_1mese_pct": 9.72,
    "var95_1mese_storico_pct": 4.41,
    "cvar95_1mese_storico_pct": 5.44,
    "tail_ratio": 1.18,
-   "common_sense_ratio": 1.49
+   "common_sense_ratio": 1.5
   },
   "efficienza": {
-   "sharpe": 1.33,
+   "sharpe": 1.35,
    "sharpe_errore_std": 0.53,
-   "sharpe_ic95_min": 0.29,
-   "sharpe_ic95_max": 2.38,
-   "psr_vs_zero_pct": 99.26,
-   "dsr_pct": 87.92,
-   "sortino": 1.23,
-   "calmar": 1.24,
-   "mar": 1.24,
-   "sterling": 1.75,
-   "burke": 0.71,
-   "martin_ulcer_ratio": 5.63,
-   "pain_ratio": 9.11,
+   "sharpe_ic95_min": 0.31,
+   "sharpe_ic95_max": 2.4,
+   "psr_vs_zero_pct": 99.32,
+   "dsr_pct": 88.54,
+   "sortino": 1.25,
+   "calmar": 1.25,
+   "mar": 1.25,
+   "sterling": 1.78,
+   "burke": 0.72,
+   "martin_ulcer_ratio": 5.72,
+   "pain_ratio": 9.25,
    "omega": 1.27,
-   "kappa3": 2.3,
-   "recovery_factor": 5.47,
-   "rendimento_per_unita_dd": 1.24
+   "kappa3": 2.33,
+   "recovery_factor": 5.57,
+   "rendimento_per_unita_dd": 1.25
   },
   "distribuzione": {
    "asimmetria_giornaliera": -0.54,
-   "curtosi_eccesso_giornaliera": 4.51,
-   "asimmetria_mensile": -0.31,
-   "curtosi_eccesso_mensile": -0.28,
-   "jarque_bera": 796.33,
+   "curtosi_eccesso_giornaliera": 4.53,
+   "asimmetria_mensile": -0.32,
+   "curtosi_eccesso_mensile": -0.23,
+   "jarque_bera": 804.33,
    "jarque_bera_p": 0.0,
    "shapiro_p": 0.0,
    "normalita_rifiutata": true,
    "hurst": 0.59,
    "ljung_box": {
-    "Q": 13.36,
-    "p_value": 0.2044,
+    "Q": 13.3,
+    "p_value": 0.2076,
     "lags": 10,
-    "acf1": -0.0353
+    "acf1": -0.0372
    },
    "istogramma": {
     "centri_pct": [
@@ -951,10 +951,10 @@
      5,
      14,
      31,
-     38,
+     37,
      51,
      85,
-     104,
+     105,
      135,
      132,
      92,
@@ -984,27 +984,27 @@
      0.0,
      0.01,
      0.03,
-     0.1,
-     0.25,
-     0.6,
-     1.34,
-     2.8,
-     5.47,
-     9.95,
-     16.86,
-     26.62,
-     39.19,
-     53.77,
-     68.75,
+     0.09,
+     0.24,
+     0.59,
+     1.33,
+     2.78,
+     5.44,
+     9.9,
+     16.79,
+     26.55,
+     39.11,
+     53.7,
+     68.71,
      81.93,
-     91.0,
-     94.21,
-     90.9,
-     81.74,
-     68.51,
-     53.51,
-     38.96,
-     26.44,
+     91.04,
+     94.28,
+     90.99,
+     81.83,
+     68.58,
+     53.57,
+     38.99,
+     26.45,
      16.72,
      9.85,
      5.41,
@@ -1017,484 +1017,484 @@
      0.01,
      0.0
     ],
-    "media_pct": 0.077,
-    "sigma_pct": 0.912
+    "media_pct": 0.078,
+    "sigma_pct": 0.911
    },
    "qq": [
     [
-     -2.894,
+     -2.891,
      -5.608
     ],
     [
-     -2.269,
+     -2.266,
      -3.679
     ],
     [
-     -2.061,
+     -2.058,
      -2.852
     ],
     [
-     -1.926,
+     -1.924,
      -2.579
     ],
     [
-     -1.825,
+     -1.822,
      -2.322
     ],
     [
-     -1.743,
+     -1.74,
      -2.208
     ],
     [
-     -1.673,
+     -1.671,
      -1.809
     ],
     [
-     -1.612,
+     -1.61,
      -1.58
     ],
     [
-     -1.558,
+     -1.556,
      -1.468
     ],
     [
-     -1.509,
+     -1.507,
      -1.414
     ],
     [
-     -1.465,
+     -1.463,
      -1.311
     ],
     [
-     -1.424,
+     -1.421,
      -1.283
     ],
     [
-     -1.385,
+     -1.383,
      -1.211
     ],
     [
-     -1.349,
+     -1.347,
      -1.16
     ],
     [
-     -1.315,
+     -1.313,
      -1.131
     ],
     [
-     -1.283,
+     -1.281,
      -1.104
     ],
     [
-     -1.253,
+     -1.251,
      -1.073
     ],
     [
-     -1.224,
+     -1.222,
      -1.057
     ],
     [
-     -1.196,
+     -1.194,
      -1.047
     ],
     [
-     -1.169,
+     -1.167,
      -1.011
     ],
     [
-     -1.144,
-     -0.993
+     -1.142,
+     -0.989
     ],
     [
-     -1.119,
-     -0.978
+     -1.117,
+     -0.971
     ],
     [
-     -1.095,
-     -0.955
+     -1.093,
+     -0.954
     ],
     [
-     -1.072,
-     -0.899
+     -1.07,
+     -0.894
     ],
     [
-     -1.05,
-     -0.87
+     -1.048,
+     -0.858
     ],
     [
-     -1.028,
-     -0.838
+     -1.026,
+     -0.832
     ],
     [
-     -1.007,
-     -0.813
+     -1.005,
+     -0.811
     ],
     [
-     -0.986,
-     -0.803
+     -0.985,
+     -0.796
     ],
     [
-     -0.966,
-     -0.778
+     -0.965,
+     -0.776
     ],
     [
-     -0.947,
-     -0.755
+     -0.945,
+     -0.75
     ],
     [
-     -0.928,
-     -0.73
+     -0.926,
+     -0.72
     ],
     [
-     -0.909,
+     -0.907,
      -0.696
     ],
     [
-     -0.891,
-     -0.684
+     -0.889,
+     -0.679
     ],
     [
-     -0.873,
-     -0.669
+     -0.871,
+     -0.664
     ],
     [
-     -0.856,
-     -0.648
+     -0.854,
+     -0.643
     ],
     [
-     -0.838,
-     -0.626
+     -0.837,
+     -0.619
     ],
     [
-     -0.822,
-     -0.609
+     -0.82,
+     -0.596
     ],
     [
-     -0.805,
-     -0.59
+     -0.803,
+     -0.582
     ],
     [
-     -0.789,
-     -0.579
+     -0.787,
+     -0.572
     ],
     [
-     -0.773,
-     -0.564
+     -0.771,
+     -0.563
     ],
     [
-     -0.757,
-     -0.54
+     -0.755,
+     -0.539
     ],
     [
-     -0.742,
-     -0.533
+     -0.74,
+     -0.529
     ],
     [
-     -0.726,
-     -0.522
+     -0.725,
+     -0.519
     ],
     [
-     -0.711,
-     -0.513
+     -0.71,
+     -0.502
     ],
     [
-     -0.696,
-     -0.496
+     -0.695,
+     -0.488
     ],
     [
-     -0.682,
-     -0.487
+     -0.68,
+     -0.483
     ],
     [
-     -0.667,
-     -0.476
+     -0.666,
+     -0.474
     ],
     [
-     -0.653,
-     -0.47
+     -0.652,
+     -0.469
     ],
     [
-     -0.639,
-     -0.454
+     -0.638,
+     -0.448
     ],
     [
-     -0.625,
-     -0.444
+     -0.624,
+     -0.439
     ],
     [
-     -0.612,
-     -0.436
+     -0.61,
+     -0.431
     ],
     [
-     -0.598,
-     -0.423
+     -0.596,
+     -0.412
     ],
     [
-     -0.584,
+     -0.583,
      -0.391
     ],
     [
-     -0.571,
-     -0.376
+     -0.57,
+     -0.374
     ],
     [
-     -0.558,
-     -0.367
+     -0.557,
+     -0.366
     ],
     [
-     -0.545,
-     -0.356
+     -0.544,
+     -0.354
     ],
     [
-     -0.532,
-     -0.346
+     -0.531,
+     -0.342
     ],
     [
-     -0.519,
-     -0.333
+     -0.518,
+     -0.33
     ],
     [
-     -0.507,
-     -0.324
+     -0.505,
+     -0.318
     ],
     [
-     -0.494,
-     -0.316
+     -0.493,
+     -0.314
     ],
     [
-     -0.482,
-     -0.308
+     -0.48,
+     -0.304
     ],
     [
-     -0.469,
-     -0.301
+     -0.468,
+     -0.299
     ],
     [
-     -0.457,
-     -0.291
+     -0.456,
+     -0.288
     ],
     [
-     -0.445,
-     -0.283
+     -0.444,
+     -0.279
     ],
     [
-     -0.433,
-     -0.274
+     -0.432,
+     -0.272
     ],
     [
-     -0.421,
-     -0.271
+     -0.42,
+     -0.27
     ],
     [
-     -0.409,
-     -0.268
+     -0.408,
+     -0.267
     ],
     [
-     -0.397,
+     -0.396,
      -0.263
     ],
     [
-     -0.386,
+     -0.384,
      -0.261
     ],
     [
-     -0.374,
+     -0.373,
      -0.259
     ],
     [
-     -0.362,
-     -0.255
+     -0.361,
+     -0.25
     ],
     [
-     -0.351,
-     -0.241
+     -0.35,
+     -0.239
     ],
     [
-     -0.339,
-     -0.236
+     -0.338,
+     -0.229
     ],
     [
-     -0.328,
-     -0.227
+     -0.327,
+     -0.225
     ],
     [
-     -0.317,
-     -0.211
+     -0.315,
+     -0.208
     ],
     [
-     -0.305,
-     -0.2
+     -0.304,
+     -0.191
     ],
     [
-     -0.294,
-     -0.186
+     -0.293,
+     -0.179
     ],
     [
-     -0.283,
-     -0.176
+     -0.282,
+     -0.173
     ],
     [
-     -0.272,
+     -0.271,
      -0.169
     ],
     [
-     -0.261,
-     -0.164
+     -0.26,
+     -0.162
     ],
     [
-     -0.25,
+     -0.249,
      -0.152
     ],
     [
-     -0.239,
+     -0.238,
      -0.136
     ],
     [
-     -0.228,
+     -0.227,
      -0.126
     ],
     [
-     -0.217,
+     -0.216,
      -0.117
     ],
     [
-     -0.207,
+     -0.205,
      -0.103
     ],
     [
-     -0.196,
+     -0.195,
      -0.094
     ],
     [
-     -0.185,
+     -0.184,
      -0.09
     ],
     [
-     -0.174,
+     -0.173,
      -0.075
     ],
     [
-     -0.164,
+     -0.163,
      -0.051
     ],
     [
-     -0.153,
+     -0.152,
      -0.041
     ],
     [
-     -0.143,
+     -0.141,
      -0.033
     ],
     [
-     -0.132,
+     -0.131,
      -0.022
     ],
     [
-     -0.121,
+     -0.12,
      -0.011
     ],
     [
-     -0.111,
+     -0.11,
      -0.0
     ],
     [
-     -0.1,
+     -0.099,
      0.003
     ],
     [
-     -0.09,
+     -0.089,
      0.01
     ],
     [
-     -0.08,
+     -0.079,
      0.012
     ],
     [
-     -0.069,
+     -0.068,
      0.017
     ],
     [
-     -0.059,
+     -0.058,
      0.026
     ],
     [
-     -0.048,
+     -0.047,
      0.034
     ],
     [
-     -0.038,
+     -0.037,
      0.041
     ],
     [
-     -0.028,
+     -0.027,
      0.047
     ],
     [
-     -0.017,
+     -0.016,
      0.048
     ],
     [
-     -0.007,
+     -0.006,
      0.056
     ],
     [
-     0.003,
+     0.004,
      0.063
     ],
     [
-     0.014,
+     0.015,
      0.074
     ],
     [
-     0.024,
+     0.025,
      0.084
     ],
     [
-     0.034,
+     0.035,
      0.088
     ],
     [
-     0.044,
+     0.045,
      0.09
     ],
     [
-     0.055,
+     0.056,
      0.098
     ],
     [
-     0.065,
+     0.066,
      0.113
     ],
     [
-     0.075,
+     0.076,
      0.116
     ],
     [
-     0.086,
+     0.087,
      0.123
     ],
     [
-     0.096,
+     0.097,
      0.125
     ],
     [
-     0.106,
+     0.107,
      0.132
     ],
     [
-     0.116,
+     0.117,
      0.142
     ],
     [
-     0.127,
+     0.128,
      0.149
     ],
     [
-     0.137,
+     0.138,
      0.155
     ],
     [
-     0.147,
+     0.148,
      0.158
     ],
     [
@@ -1502,11 +1502,11 @@
      0.163
     ],
     [
-     0.168,
+     0.169,
      0.179
     ],
     [
-     0.178,
+     0.179,
      0.191
     ],
     [
@@ -1514,19 +1514,19 @@
      0.197
     ],
     [
-     0.199,
+     0.2,
      0.205
     ],
     [
-     0.209,
+     0.21,
      0.21
     ],
     [
-     0.22,
+     0.221,
      0.215
     ],
     [
-     0.23,
+     0.231,
      0.216
     ],
     [
@@ -1534,7 +1534,7 @@
      0.226
     ],
     [
-     0.251,
+     0.252,
      0.234
     ],
     [
@@ -1542,7 +1542,7 @@
      0.24
     ],
     [
-     0.272,
+     0.273,
      0.251
     ],
     [
@@ -1550,7 +1550,7 @@
      0.261
     ],
     [
-     0.293,
+     0.294,
      0.267
     ],
     [
@@ -1558,11 +1558,11 @@
      0.274
     ],
     [
-     0.314,
+     0.315,
      0.279
     ],
     [
-     0.325,
+     0.326,
      0.284
     ],
     [
@@ -1570,15 +1570,15 @@
      0.287
     ],
     [
-     0.346,
+     0.347,
      0.292
     ],
     [
-     0.357,
+     0.358,
      0.297
     ],
     [
-     0.368,
+     0.369,
      0.306
     ],
     [
@@ -1590,15 +1590,15 @@
      0.332
     ],
     [
-     0.4,
+     0.401,
      0.334
     ],
     [
-     0.411,
+     0.412,
      0.339
     ],
     [
-     0.422,
+     0.423,
      0.344
     ],
     [
@@ -1610,15 +1610,15 @@
      0.361
     ],
     [
-     0.456,
+     0.457,
      0.377
     ],
     [
-     0.467,
+     0.468,
      0.383
     ],
     [
-     0.478,
+     0.479,
      0.388
     ],
     [
@@ -1626,7 +1626,7 @@
      0.393
     ],
     [
-     0.501,
+     0.502,
      0.403
     ],
     [
@@ -1634,7 +1634,7 @@
      0.412
     ],
     [
-     0.524,
+     0.525,
      0.419
     ],
     [
@@ -1642,31 +1642,31 @@
      0.431
     ],
     [
-     0.547,
+     0.548,
      0.439
     ],
     [
-     0.559,
+     0.56,
      0.452
     ],
     [
-     0.571,
+     0.572,
      0.456
     ],
     [
-     0.583,
+     0.584,
      0.46
     ],
     [
-     0.595,
+     0.596,
      0.476
     ],
     [
-     0.607,
+     0.608,
      0.489
     ],
     [
-     0.619,
+     0.62,
      0.492
     ],
     [
@@ -1674,7 +1674,7 @@
      0.499
     ],
     [
-     0.644,
+     0.645,
      0.51
     ],
     [
@@ -1682,11 +1682,11 @@
      0.516
     ],
     [
-     0.669,
+     0.67,
      0.525
     ],
     [
-     0.682,
+     0.683,
      0.537
     ],
     [
@@ -1698,11 +1698,11 @@
      0.554
     ],
     [
-     0.721,
+     0.722,
      0.575
     ],
     [
-     0.734,
+     0.735,
      0.58
     ],
     [
@@ -1710,7 +1710,7 @@
      0.591
     ],
     [
-     0.761,
+     0.762,
      0.623
     ],
     [
@@ -1730,7 +1730,7 @@
      0.664
     ],
     [
-     0.831,
+     0.832,
      0.668
     ],
     [
@@ -1750,7 +1750,7 @@
      0.709
     ],
     [
-     0.906,
+     0.907,
      0.719
     ],
     [
@@ -1770,11 +1770,11 @@
      0.765
     ],
     [
-     0.987,
+     0.988,
      0.782
     ],
     [
-     1.004,
+     1.005,
      0.795
     ],
     [
@@ -1802,7 +1802,7 @@
      0.927
     ],
     [
-     1.134,
+     1.135,
      0.933
     ],
     [
@@ -1822,7 +1822,7 @@
      1.0
     ],
     [
-     1.242,
+     1.243,
      1.025
     ],
     [
@@ -1898,19 +1898,19 @@
      1.963
     ],
     [
-     2.052,
+     2.051,
      2.185
     ],
     [
-     2.176,
+     2.175,
      2.289
     ],
     [
-     2.358,
+     2.357,
      2.615
     ],
     [
-     2.75,
+     2.749,
      3.917
     ]
    ]
@@ -2012,7 +2012,7 @@
     "mediana_pct": 11.17,
     "p75_pct": 15.27,
     "max_pct": 35.61,
-    "corrente_pct": 33.07
+    "corrente_pct": 32.94
    },
    {
     "finestra_gg": 63,
@@ -2021,7 +2021,7 @@
     "mediana_pct": 12.07,
     "p75_pct": 16.47,
     "max_pct": 24.18,
-    "corrente_pct": 24.1
+    "corrente_pct": 24.03
    },
    {
     "finestra_gg": 126,
@@ -2030,7 +2030,7 @@
     "mediana_pct": 13.2,
     "p75_pct": 17.15,
     "max_pct": 21.07,
-    "corrente_pct": 20.62
+    "corrente_pct": 20.57
    },
    {
     "finestra_gg": 252,
@@ -2038,8 +2038,8 @@
     "p25_pct": 11.57,
     "mediana_pct": 14.11,
     "p75_pct": 15.37,
-    "max_pct": 19.26,
-    "corrente_pct": 19.26
+    "max_pct": 19.23,
+    "corrente_pct": 19.23
    }
   ],
   "finestre_peggiori": [
@@ -2134,44 +2134,44 @@
    "componenti": [
     {
      "nome": "EMVL",
-     "peso_pct": 28.66,
+     "peso_pct": 28.81,
      "vol_singola_pct": 21.53,
-     "contrib_vol_pct": 5.39,
-     "quota_rischio_pct": 37.64,
+     "contrib_vol_pct": 5.43,
+     "quota_rischio_pct": 37.87,
      "var95_componente_pct": 0.56,
      "beta_al_portafoglio": 1.31
     },
     {
      "nome": "IWMO",
-     "peso_pct": 21.38,
-     "vol_singola_pct": 20.78,
+     "peso_pct": 21.37,
+     "vol_singola_pct": 20.76,
      "contrib_vol_pct": 3.83,
-     "quota_rischio_pct": 26.75,
+     "quota_rischio_pct": 26.71,
      "var95_componente_pct": 0.4,
      "beta_al_portafoglio": 1.25
     },
     {
      "nome": "IWDA",
-     "peso_pct": 24.19,
-     "vol_singola_pct": 13.18,
+     "peso_pct": 24.23,
+     "vol_singola_pct": 13.16,
      "contrib_vol_pct": 2.49,
-     "quota_rischio_pct": 17.39,
+     "quota_rischio_pct": 17.4,
      "var95_componente_pct": 0.26,
      "beta_al_portafoglio": 0.72
     },
     {
      "nome": "ZGLD",
-     "peso_pct": 20.44,
+     "peso_pct": 20.24,
      "vol_singola_pct": 19.27,
-     "contrib_vol_pct": 2.04,
-     "quota_rischio_pct": 14.23,
+     "contrib_vol_pct": 2.01,
+     "quota_rischio_pct": 14.02,
      "var95_componente_pct": 0.21,
-     "beta_al_portafoglio": 0.7
+     "beta_al_portafoglio": 0.69
     },
     {
      "nome": "FWRA",
-     "peso_pct": 5.34,
-     "vol_singola_pct": 13.96,
+     "peso_pct": 5.35,
+     "vol_singola_pct": 13.95,
      "contrib_vol_pct": 0.57,
      "quota_rischio_pct": 4.0,
      "var95_componente_pct": 0.06,
@@ -2179,12 +2179,12 @@
     }
    ],
    "vol_portafoglio_pct": 14.33,
-   "somma_vol_singole_pct": 18.48,
-   "beneficio_diversificazione_pct": 4.16,
+   "somma_vol_singole_pct": 18.47,
+   "beneficio_diversificazione_pct": 4.15,
    "diversification_ratio": 1.29,
-   "hhi": 0.231,
+   "hhi": 0.2312,
    "n_equivalente_posizioni": 4.33,
-   "numero_effettivo_scommesse": 2.94,
+   "numero_effettivo_scommesse": 2.95,
    "posizioni_n": 5
   },
   "stagionalita": [
@@ -2268,7 +2268,7 @@
    {
     "mese": "Dic",
     "n": 4,
-    "medio_pct": 0.83,
+    "medio_pct": 1.04,
     "mediano_pct": 0.8,
     "positivi_pct": 75.0
    }
@@ -2328,7 +2328,7 @@
    },
    {
     "periodo": "2026 T4",
-    "ret_pct": -9.2
+    "ret_pct": -8.42
    }
   ],
   "regimi": {
@@ -2361,7 +2361,7 @@
      "regime": "vol alta (Q4)",
      "giorni": 218,
      "vol_media_pct": 21.6,
-     "rend_ann_pct": 6.38,
+     "rend_ann_pct": 7.36,
      "giorni_positivi_pct": 53.21,
      "peggior_giorno_pct": -5.61
     }
@@ -2377,8 +2377,8 @@
     {
      "fase": "mercato giu",
      "giorni": 380,
-     "portafoglio_ann_pct": -122.04,
-     "benchmark_ann_pct": -149.7,
+     "portafoglio_ann_pct": -121.48,
+     "benchmark_ann_pct": -149.02,
      "cattura_pct": 81.52
     }
    ]
@@ -2389,79 +2389,79 @@
     "alpha_ann_pct": 6.46,
     "correlazione": 0.77,
     "r_quadro": 0.59,
-    "tracking_error_pct": 9.49,
+    "tracking_error_pct": 9.48,
     "information_ratio": 0.43,
     "up_capture_pct": 80.35,
-    "down_capture_pct": 91.01,
+    "down_capture_pct": 90.98,
     "beta_up": 0.81,
     "beta_down": 0.87,
     "batting_average_pct": 52.7,
-    "m2_ann_pct": 17.56,
-    "perf_bench_pct": 65.84,
-    "cagr_bench_pct": 15.73,
-    "vol_bench_pct": 13.17,
+    "m2_ann_pct": 17.77,
+    "perf_bench_pct": 67.58,
+    "cagr_bench_pct": 16.08,
+    "vol_bench_pct": 13.15,
     "maxdd_bench_pct": -21.59,
-    "extra_rendimento_pct": 24.63,
+    "extra_rendimento_pct": 24.53,
     "oss_n": 890
    },
    "MSCI EM IMI (EUR)": {
     "beta": 0.64,
-    "alpha_ann_pct": 9.81,
+    "alpha_ann_pct": 9.83,
     "correlazione": 0.88,
-    "r_quadro": 0.78,
-    "tracking_error_pct": 9.93,
-    "information_ratio": 0.45,
-    "up_capture_pct": 38.04,
-    "down_capture_pct": 79.85,
+    "r_quadro": 0.77,
+    "tracking_error_pct": 9.94,
+    "information_ratio": 0.44,
+    "up_capture_pct": 37.8,
+    "down_capture_pct": 79.71,
     "beta_up": 0.65,
     "beta_down": 0.72,
     "batting_average_pct": 52.02,
-    "m2_ann_pct": 26.55,
-    "perf_bench_pct": 57.37,
-    "cagr_bench_pct": 13.99,
-    "vol_bench_pct": 19.91,
+    "m2_ann_pct": 26.91,
+    "perf_bench_pct": 59.38,
+    "cagr_bench_pct": 14.41,
+    "vol_bench_pct": 19.92,
     "maxdd_bench_pct": -19.56,
-    "extra_rendimento_pct": 33.1,
+    "extra_rendimento_pct": 32.72,
     "oss_n": 890
    },
    "60/40 globale (EUR)": {
     "beta": 1.26,
-    "alpha_ann_pct": 6.28,
+    "alpha_ann_pct": 6.25,
     "correlazione": 0.77,
     "r_quadro": 0.6,
     "tracking_error_pct": 9.45,
     "information_ratio": 0.95,
     "up_capture_pct": 151.59,
-    "down_capture_pct": 109.22,
+    "down_capture_pct": 109.26,
     "beta_up": 1.24,
     "beta_down": 1.33,
     "batting_average_pct": 53.6,
-    "m2_ann_pct": 11.87,
-    "perf_bench_pct": 42.07,
-    "cagr_bench_pct": 10.67,
-    "vol_bench_pct": 8.9,
+    "m2_ann_pct": 12.01,
+    "perf_bench_pct": 43.14,
+    "cagr_bench_pct": 10.91,
+    "vol_bench_pct": 8.89,
     "maxdd_bench_pct": -14.56,
-    "extra_rendimento_pct": 48.41,
+    "extra_rendimento_pct": 48.96,
     "oss_n": 890
    },
    "Oro (EUR)": {
     "beta": 0.39,
-    "alpha_ann_pct": 11.34,
+    "alpha_ann_pct": 11.6,
     "correlazione": 0.52,
     "r_quadro": 0.27,
     "tracking_error_pct": 17.11,
-    "information_ratio": -0.07,
+    "information_ratio": -0.06,
     "up_capture_pct": 22.18,
-    "down_capture_pct": 61.34,
+    "down_capture_pct": 61.06,
     "beta_up": 0.34,
     "beta_down": 0.4,
-    "batting_average_pct": 51.12,
-    "m2_ann_pct": 25.67,
-    "perf_bench_pct": 93.29,
-    "cagr_bench_pct": 20.96,
+    "batting_average_pct": 51.24,
+    "m2_ann_pct": 26.01,
+    "perf_bench_pct": 93.11,
+    "cagr_bench_pct": 20.93,
     "vol_bench_pct": 19.26,
     "maxdd_bench_pct": -31.7,
-    "extra_rendimento_pct": -2.81,
+    "extra_rendimento_pct": -1.01,
     "oss_n": 890
    }
   }
@@ -3170,7 +3170,7 @@
    ],
    [
     "2026-12-11",
-    30.74
+    30.63
    ]
   ],
   "vol_60gg": [
@@ -3852,7 +3852,7 @@
    ],
    [
     "2026-12-11",
-    24.45
+    24.38
    ]
   ],
   "vol_90gg": [
@@ -4510,7 +4510,7 @@
    ],
    [
     "2026-12-11",
-    21.29
+    21.24
    ]
   ],
   "vol_252gg": [
@@ -5032,7 +5032,7 @@
    ],
    [
     "2026-12-11",
-    19.26
+    19.23
    ]
   ],
   "vol_ewma": [
@@ -5758,7 +5758,7 @@
    ],
    [
     "2026-12-11",
-    27.68
+    27.41
    ]
   ],
   "sharpe_126gg": [
@@ -6384,7 +6384,7 @@
    ],
    [
     "2026-12-11",
-    -0.84
+    -0.76
    ]
   ],
   "sharpe_252gg": [
@@ -6906,7 +6906,7 @@
    ],
    [
     "2026-12-11",
-    0.89
+    0.93
    ]
   ],
   "sortino_252gg": [
@@ -7428,7 +7428,7 @@
    ],
    [
     "2026-12-11",
-    0.85
+    0.9
    ]
   ],
   "rolling12m": [
@@ -7554,7 +7554,7 @@
    ],
    [
     "2026-12",
-    12.92
+    13.88
    ]
   ],
   "rolling6m": [
@@ -7704,7 +7704,7 @@
    ],
    [
     "2026-12",
-    -7.54
+    -6.75
    ]
   ],
   "beta_126gg__MSCI World (EUR)": [
@@ -8330,7 +8330,7 @@
    ],
    [
     "2026-12-11",
-    1.22
+    1.23
    ]
   ],
   "corr_126gg__MSCI World (EUR)": [
@@ -9682,7 +9682,7 @@
    ],
    [
     "2026-12-11",
-    14.85
+    14.64
    ]
   ],
   "beta_126gg__MSCI EM IMI (EUR)": [
@@ -11660,7 +11660,7 @@
    ],
    [
     "2026-12-11",
-    21.03
+    20.53
    ]
   ],
   "beta_126gg__60/40 globale (EUR)": [
@@ -12286,7 +12286,7 @@
    ],
    [
     "2026-12-11",
-    1.73
+    1.74
    ]
   ],
   "corr_126gg__60/40 globale (EUR)": [
@@ -13638,7 +13638,7 @@
    ],
    [
     "2026-12-11",
-    34.08
+    34.2
    ]
   ],
   "beta_126gg__Oro (EUR)": [
@@ -14264,7 +14264,7 @@
    ],
    [
     "2026-12-11",
-    0.59
+    0.58
    ]
   ],
   "corr_126gg__Oro (EUR)": [
@@ -15616,7 +15616,7 @@
    ],
    [
     "2026-12-11",
-    -1.45
+    -0.52
    ]
   ]
  },
@@ -16343,7 +16343,7 @@
   ],
   [
    "2026-12-11",
-   1904764.0
+   1921037.0
   ]
  ],
  "index_weekly": [
@@ -17069,7 +17069,7 @@
   ],
   [
    "2026-12-11",
-   190.48
+   192.1
   ]
  ],
  "bench_index_weekly": {
@@ -17796,7 +17796,7 @@
    ],
    [
     "2026-12-11",
-    165.84
+    167.58
    ]
   ],
   "MSCI EM IMI (EUR)": [
@@ -18522,7 +18522,7 @@
    ],
    [
     "2026-12-11",
-    157.37
+    159.38
    ]
   ],
   "60/40 globale (EUR)": [
@@ -19248,7 +19248,7 @@
    ],
    [
     "2026-12-11",
-    142.07
+    143.14
    ]
   ],
   "Oro (EUR)": [
@@ -19974,7 +19974,7 @@
    ],
    [
     "2026-12-11",
-    193.29
+    193.11
    ]
   ]
  },
@@ -20020,7 +20020,7 @@
   "2026-09": 2.15,
   "2026-10": -4.55,
   "2026-11": -3.42,
-  "2026-12": -1.5
+  "2026-12": -0.66
  },
  "monthly_matrix": {
   "2023": {
@@ -20074,8 +20074,8 @@
    "m09": 2.15,
    "m10": -4.55,
    "m11": -3.42,
-   "m12": -1.5,
-   "tot": 12.92
+   "m12": -0.66,
+   "tot": 13.88
   }
  },
  "annual": [
@@ -20102,7 +20102,7 @@
   },
   {
    "anno": "2026",
-   "ret_pct": 12.92,
+   "ret_pct": 13.88,
    "parziale": true,
    "da": "2026-01-01",
    "a": "2026-12-11"
@@ -20231,7 +20231,7 @@
   ],
   [
    "2026-12",
-   12.92
+   13.88
   ]
  ],
  "drawdown_weekly": [
@@ -20957,7 +20957,7 @@
   ],
   [
    "2026-12-11",
-   -11.39
+   -10.64
   ]
  ],
  "max_dd_date": "2025-04-09",
@@ -20981,8 +20981,8 @@
     0.68,
     1.0,
     0.72,
-    0.23,
-    0.69
+    0.22,
+    0.68
    ],
    [
     0.55,
@@ -20993,14 +20993,14 @@
    ],
    [
     0.28,
-    0.23,
+    0.22,
     0.18,
     1.0,
     0.19
    ],
    [
     0.58,
-    0.69,
+    0.68,
     0.91,
     0.19,
     1.0
@@ -21039,7 +21039,7 @@
    ],
    "Oro (EUR)": [
     0.28,
-    0.23,
+    0.22,
     0.18,
     1.0,
     0.19
@@ -21056,13 +21056,13 @@
    "ccy": "EUR",
    "shares": 6951.315529,
    "cost_px": 37.8304,
-   "last_px": 78.5337,
-   "pl_pct": 107.59,
-   "pl_base_pct": 107.59,
-   "value_base": 545913.0,
+   "last_px": 79.6073,
+   "pl_pct": 110.43,
+   "pl_base_pct": 110.43,
+   "value_base": 553376.0,
    "cost_base": 262971.0,
-   "contrib_pp": 35.01,
-   "weight_now_pct": 28.66,
+   "contrib_pp": 35.76,
+   "weight_now_pct": 28.81,
    "weight_cost_pct": 22.54,
    "vol_ann_pct": 21.53,
    "max_dd_pct": -20.39,
@@ -21079,15 +21079,15 @@
    "ccy": "EUR",
    "shares": 4541.291084,
    "cost_px": 62.5658,
-   "last_px": 89.6723,
-   "pl_pct": 43.32,
-   "pl_base_pct": 43.32,
-   "value_base": 407228.0,
+   "last_px": 90.3849,
+   "pl_pct": 44.46,
+   "pl_base_pct": 44.46,
+   "value_base": 410464.0,
    "cost_base": 284130.0,
-   "contrib_pp": 17.64,
-   "weight_now_pct": 21.38,
+   "contrib_pp": 17.96,
+   "weight_now_pct": 21.37,
    "weight_cost_pct": 24.35,
-   "vol_ann_pct": 20.78,
+   "vol_ann_pct": 20.76,
    "max_dd_pct": -23.4,
    "realized_base": 53301.0,
    "target_pct": 22.5,
@@ -21102,15 +21102,15 @@
    "ccy": "EUR",
    "shares": 3675.061696,
    "cost_px": 82.7591,
-   "last_px": 125.37,
-   "pl_pct": 51.49,
-   "pl_base_pct": 51.49,
-   "value_base": 460742.0,
+   "last_px": 126.68,
+   "pl_pct": 53.07,
+   "pl_base_pct": 53.07,
+   "value_base": 465557.0,
    "cost_base": 304145.0,
-   "contrib_pp": 16.27,
-   "weight_now_pct": 24.19,
+   "contrib_pp": 16.76,
+   "weight_now_pct": 24.23,
    "weight_cost_pct": 26.07,
-   "vol_ann_pct": 13.18,
+   "vol_ann_pct": 13.16,
    "max_dd_pct": -21.59,
    "realized_base": 6148.0,
    "target_pct": 22.5,
@@ -21125,13 +21125,13 @@
    "ccy": "EUR",
    "shares": 382.015752,
    "cost_px": 652.6122,
-   "last_px": 1018.9415,
-   "pl_pct": 56.13,
-   "pl_base_pct": 56.13,
-   "value_base": 389252.0,
+   "last_px": 1018.025,
+   "pl_pct": 55.99,
+   "pl_base_pct": 55.99,
+   "value_base": 388902.0,
    "cost_base": 249308.0,
-   "contrib_pp": 17.93,
-   "weight_now_pct": 20.44,
+   "contrib_pp": 17.9,
+   "weight_now_pct": 20.24,
    "weight_cost_pct": 21.37,
    "vol_ann_pct": 19.27,
    "max_dd_pct": -31.7,
@@ -21148,15 +21148,15 @@
    "ccy": "EUR",
    "shares": 12612.157844,
    "cost_px": 5.2489,
-   "last_px": 8.058,
-   "pl_pct": 53.52,
-   "pl_base_pct": 53.52,
-   "value_base": 101629.0,
+   "last_px": 8.146,
+   "pl_pct": 55.19,
+   "pl_base_pct": 55.19,
+   "value_base": 102739.0,
    "cost_base": 66200.0,
-   "contrib_pp": 3.62,
-   "weight_now_pct": 5.34,
+   "contrib_pp": 3.73,
+   "weight_now_pct": 5.35,
    "weight_cost_pct": 5.67,
-   "vol_ann_pct": 13.96,
+   "vol_ann_pct": 13.95,
    "max_dd_pct": -21.0,
    "realized_base": 730.0,
    "target_pct": 5.0,

@@ -3,8 +3,8 @@
  "label": "VITA 5M · investimento reale",
  "base_currency": "CHF",
  "inception": "2026-11-23",
- "asof": "2026-12-15",
- "generato": "2026-12-16T17:27:01+00:00",
+ "asof": "2026-12-16",
+ "generato": "2026-12-16T21:42:58+00:00",
  "nota_privacy": "Importi in CHF calcolati dal capitale del programma (CHF 3.000.000) e dalle quote d'acquisto riconciliate con le contabili Raiffeisen. La pagina è raggiungibile da chiunque abbia il link.",
  "programma_investito_pct": 66.36,
  "tranches": [
@@ -28,18 +28,18 @@
   }
  ],
  "live": {
-  "rend_twr_pct": -0.01,
-  "rend_giorno_pct": -0.95,
+  "rend_twr_pct": -0.18,
+  "rend_giorno_pct": -0.17,
   "giorno_esecuzione_pct": 1.34,
-  "rend_dal_costo_pct": -0.19,
+  "rend_dal_costo_pct": -0.36,
   "vol20_pct": null,
   "stats": {
-   "n": 16,
-   "rend_pct": -0.01,
+   "n": 17,
+   "rend_pct": -0.18,
    "cagr_pct": null,
-   "vol_pct": 27.5,
-   "max_dd_pct": -3.78,
-   "dd_corrente_pct": -3.78,
+   "vol_pct": 26.64,
+   "max_dd_pct": -3.94,
+   "dd_corrente_pct": -3.94,
    "var95_1d_pct": null,
    "cvar95_1d_pct": null,
    "peggior_giorno_pct": -3.16,
@@ -47,8 +47,8 @@
   },
   "relativo": {},
   "bench_pct": {
-   "S&P 500 TR (CHF)": -1.13,
-   "MSCI World TR (CHF)": -0.2
+   "S&P 500 TR (CHF)": -1.15,
+   "MSCI World TR (CHF)": -0.4
   },
   "serie": {
    "date": [
@@ -68,7 +68,8 @@
     "2026-12-10",
     "2026-12-11",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "VITA 5M (TWR)": [
     100.0,
@@ -87,7 +88,8 @@
     101.53,
     101.46,
     100.95,
-    99.99
+    99.99,
+    99.82
    ],
    "S&P 500 TR (CHF)": [
     100.0,
@@ -106,7 +108,8 @@
     99.83,
     101.03,
     100.07,
-    98.87
+    98.87,
+    98.85
    ],
    "MSCI World TR (CHF)": [
     100.0,
@@ -125,7 +128,8 @@
     100.77,
     101.77,
     100.8,
-    99.8
+    99.8,
+    99.6
    ],
    "drawdown": [
     0.0,
@@ -144,52 +148,53 @@
     -2.3,
     -2.36,
     -2.86,
-    -3.78
+    -3.78,
+    -3.94
    ]
   }
  },
  "exante": {
   "pesi_correnti": {
-   "n": 766,
-   "rend_pct": 59.4,
-   "cagr_pct": 16.58,
-   "vol_pct": 15.49,
-   "max_dd_pct": -17.34,
-   "dd_corrente_pct": -12.15,
+   "n": 767,
+   "rend_pct": 59.11,
+   "cagr_pct": 16.49,
+   "vol_pct": 15.53,
+   "max_dd_pct": -17.38,
+   "dd_corrente_pct": -12.33,
    "var95_1d_pct": 1.41,
-   "cvar95_1d_pct": 2.39,
-   "peggior_giorno_pct": -6.02,
-   "miglior_giorno_pct": 4.85,
-   "sharpe": 1.07,
-   "calmar": 0.96,
-   "sortino": 1.51,
+   "cvar95_1d_pct": 2.4,
+   "peggior_giorno_pct": -6.04,
+   "miglior_giorno_pct": 4.87,
+   "sharpe": 1.06,
+   "calmar": 0.95,
+   "sortino": 1.5,
    "peggior_mese_pct": -7.14,
    "mesi_positivi_pct": 69.44,
    "contributi_rischio_pct": {
-    "WORLD": 17.9,
-    "IWMO": 33.4,
-    "EIMI": 24.0,
-    "ZGLD": 14.7,
+    "WORLD": 17.7,
+    "IWMO": 33.8,
+    "EIMI": 24.2,
+    "ZGLD": 14.3,
     "FWRA": 4.0,
     "EMVL": 6.1
    },
-   "var95_1m_param_pct": 7.36,
+   "var95_1m_param_pct": 7.37,
    "relativo": {
     "S&P 500 TR (CHF)": {
      "beta": 0.75,
      "correlazione": 0.81,
-     "tracking_error_pct": 10.08,
-     "info_ratio": 0.19,
-     "up_capture_pct": 76.01,
-     "down_capture_pct": 70.11
+     "tracking_error_pct": 10.06,
+     "info_ratio": 0.18,
+     "up_capture_pct": 76.3,
+     "down_capture_pct": 70.51
     },
     "MSCI World TR (CHF)": {
      "beta": 0.8,
      "correlazione": 0.83,
-     "tracking_error_pct": 9.18,
+     "tracking_error_pct": 9.15,
      "info_ratio": 0.27,
-     "up_capture_pct": 81.09,
-     "down_capture_pct": 75.34
+     "up_capture_pct": 81.4,
+     "down_capture_pct": 75.7
     }
    },
    "stress": [
@@ -197,7 +202,7 @@
      "nome": "Shock dazi USA",
      "da": "2025-02-19",
      "a": "2025-04-08",
-     "portafoglio_pct": -13.74,
+     "portafoglio_pct": -13.79,
      "S&P 500 TR (CHF)": -19.13,
      "MSCI World TR (CHF)": -17.85
     },
@@ -205,32 +210,32 @@
      "nome": "Correzione estate 2024",
      "da": "2024-07-16",
      "a": "2024-08-05",
-     "portafoglio_pct": -11.73,
+     "portafoglio_pct": -11.78,
      "S&P 500 TR (CHF)": -11.86,
      "MSCI World TR (CHF)": -11.76
     },
     {
      "nome": "Ultimi 3 mesi",
-     "da": "2026-09-15",
-     "a": "2026-12-15",
-     "portafoglio_pct": -8.88,
-     "S&P 500 TR (CHF)": -2.93,
-     "MSCI World TR (CHF)": -2.79
+     "da": "2026-09-16",
+     "a": "2026-12-16",
+     "portafoglio_pct": -8.84,
+     "S&P 500 TR (CHF)": -2.56,
+     "MSCI World TR (CHF)": -2.54
     }
    ]
   },
   "pesi_obiettivo": {
-   "n": 766,
-   "rend_pct": 58.91,
-   "cagr_pct": 16.46,
-   "vol_pct": 15.54,
+   "n": 767,
+   "rend_pct": 58.66,
+   "cagr_pct": 16.38,
+   "vol_pct": 15.53,
    "max_dd_pct": -17.3,
-   "dd_corrente_pct": -12.2,
+   "dd_corrente_pct": -12.34,
    "var95_1d_pct": 1.41,
    "cvar95_1d_pct": 2.4,
    "peggior_giorno_pct": -6.05,
    "miglior_giorno_pct": 4.9,
-   "sharpe": 1.06,
+   "sharpe": 1.05,
    "calmar": 0.95,
    "sortino": 1.49,
    "peggior_mese_pct": -7.14,
@@ -243,15 +248,15 @@
     "FWRA": 4.0,
     "EMVL": 6.2
    },
-   "var95_1m_param_pct": 7.38,
+   "var95_1m_param_pct": 7.37,
    "relativo": {
     "S&P 500 TR (CHF)": {
      "beta": 0.75,
      "correlazione": 0.81,
-     "tracking_error_pct": 9.97,
-     "info_ratio": 0.18,
+     "tracking_error_pct": 9.96,
+     "info_ratio": 0.17,
      "up_capture_pct": 76.56,
-     "down_capture_pct": 70.87
+     "down_capture_pct": 70.93
     },
     "MSCI World TR (CHF)": {
      "beta": 0.8,
@@ -281,22 +286,22 @@
     },
     {
      "nome": "Ultimi 3 mesi",
-     "da": "2026-09-15",
-     "a": "2026-12-15",
-     "portafoglio_pct": -8.88,
-     "S&P 500 TR (CHF)": -2.93,
-     "MSCI World TR (CHF)": -2.79
+     "da": "2026-09-16",
+     "a": "2026-12-16",
+     "portafoglio_pct": -8.82,
+     "S&P 500 TR (CHF)": -2.56,
+     "MSCI World TR (CHF)": -2.54
     }
    ]
   },
   "benchmark": {
    "S&P 500 TR (CHF)": {
-    "n": 766,
-    "rend_pct": 51.76,
-    "cagr_pct": 14.71,
-    "vol_pct": 16.74,
+    "n": 767,
+    "rend_pct": 51.73,
+    "cagr_pct": 14.68,
+    "vol_pct": 16.73,
     "max_dd_pct": -23.95,
-    "dd_corrente_pct": -7.33,
+    "dd_corrente_pct": -7.35,
     "var95_1d_pct": 1.46,
     "cvar95_1d_pct": 2.51,
     "peggior_giorno_pct": -6.76,
@@ -308,26 +313,26 @@
     "mesi_positivi_pct": 61.11
    },
    "MSCI World TR (CHF)": {
-    "n": 766,
-    "rend_pct": 49.37,
-    "cagr_pct": 14.11,
-    "vol_pct": 16.16,
+    "n": 767,
+    "rend_pct": 49.06,
+    "cagr_pct": 14.01,
+    "vol_pct": 16.15,
     "max_dd_pct": -22.57,
-    "dd_corrente_pct": -6.17,
+    "dd_corrente_pct": -6.37,
     "var95_1d_pct": 1.43,
     "cvar95_1d_pct": 2.37,
     "peggior_giorno_pct": -7.12,
     "miglior_giorno_pct": 6.42,
     "sharpe": 0.87,
-    "calmar": 0.63,
-    "sortino": 1.23,
+    "calmar": 0.62,
+    "sortino": 1.22,
     "peggior_mese_pct": -6.4,
     "mesi_positivi_pct": 63.89
    }
   },
   "finestra": [
    "2023-12-18",
-   "2026-12-15"
+   "2026-12-16"
   ],
   "equity_3a": {
    "date": [
@@ -1096,7 +1101,8 @@
     "2026-12-10",
     "2026-12-11",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "VITA 5M (pesi obiettivo)": [
     99.92,
@@ -1864,7 +1870,8 @@
     161.35,
     161.28,
     160.46,
-    158.91
+    158.91,
+    158.66
    ],
    "S&P 500 TR (CHF)": [
     100.78,
@@ -2632,7 +2639,8 @@
     153.23,
     155.06,
     153.59,
-    151.76
+    151.76,
+    151.73
    ],
    "MSCI World TR (CHF)": [
     100.53,
@@ -3400,7 +3408,8 @@
     150.82,
     152.32,
     150.85,
-    149.37
+    149.37,
+    149.06
    ]
   },
   "correlazioni": {
@@ -3419,13 +3428,13 @@
      0.7,
      0.26,
      0.86,
-     0.66
+     0.65
     ],
     [
      0.75,
      1.0,
      0.76,
-     0.27,
+     0.26,
      0.75,
      0.72
     ],
@@ -3439,7 +3448,7 @@
     ],
     [
      0.26,
-     0.27,
+     0.26,
      0.32,
      1.0,
      0.25,
@@ -3454,7 +3463,7 @@
      0.62
     ],
     [
-     0.66,
+     0.65,
      0.72,
      0.94,
      0.3,
@@ -3473,22 +3482,22 @@
    "valuta": "CHF",
    "fonte_prezzi": "WORLD.SW",
    "ter_pct": 0.09,
-   "peso_pct": 24.28,
+   "peso_pct": 24.1,
    "target_pct": 25.0,
-   "scostamento_pp": -0.72,
-   "rend_dal_carico_pct": -2.91,
-   "contributo_pp": -0.73,
-   "rend_3a_ann_pct": 10.48,
+   "scostamento_pp": -0.9,
+   "rend_dal_carico_pct": -3.77,
+   "contributo_pp": -0.94,
+   "rend_3a_ann_pct": 10.14,
    "vol_3a_pct": 13.54,
-   "contrib_rischio_corr_pct": 17.9,
+   "contrib_rischio_corr_pct": 17.7,
    "contrib_rischio_tgt_pct": 18.4,
-   "valore_quota": 0.160802692,
+   "valore_quota": 0.1593808707,
    "costo_quota": 0.1656184137,
    "var_pct": {
-    "1": -1.48,
-    "3": -2.41,
-    "5": -3.44,
-    "21": -6.44
+    "1": -0.88,
+    "3": -2.93,
+    "5": -4.91,
+    "21": -5.24
    }
   },
   {
@@ -3499,22 +3508,22 @@
    "valuta": "USD",
    "fonte_prezzi": "IWMO.SW",
    "ter_pct": 0.25,
-   "peso_pct": 25.08,
+   "peso_pct": 25.4,
    "target_pct": 25.0,
-   "scostamento_pp": 0.08,
-   "rend_dal_carico_pct": 1.01,
-   "contributo_pp": 0.25,
-   "rend_3a_ann_pct": 16.53,
+   "scostamento_pp": 0.4,
+   "rend_dal_carico_pct": 2.11,
+   "contributo_pp": 0.52,
+   "rend_3a_ann_pct": 16.92,
    "vol_3a_pct": 22.96,
-   "contrib_rischio_corr_pct": 33.4,
+   "contrib_rischio_corr_pct": 33.8,
    "contrib_rischio_tgt_pct": 33.3,
-   "valore_quota": 0.1661088418,
+   "valore_quota": 0.1679177464,
    "costo_quota": 0.1644536156,
    "var_pct": {
-    "1": -1.46,
-    "3": -1.75,
-    "5": -2.6,
-    "21": -3.22
+    "1": 1.09,
+    "3": -0.1,
+    "5": -2.77,
+    "21": -0.02
    }
   },
   {
@@ -3525,22 +3534,22 @@
    "valuta": "USD",
    "fonte_prezzi": "EIMI.SW",
    "ter_pct": 0.18,
-   "peso_pct": 19.58,
+   "peso_pct": 19.74,
    "target_pct": 20.0,
-   "scostamento_pp": -0.42,
-   "rend_dal_carico_pct": -2.36,
-   "contributo_pp": -0.47,
-   "rend_3a_ann_pct": 13.7,
-   "vol_3a_pct": 21.43,
-   "contrib_rischio_corr_pct": 24.0,
+   "scostamento_pp": -0.26,
+   "rend_dal_carico_pct": -1.74,
+   "contributo_pp": -0.35,
+   "rend_3a_ann_pct": 13.92,
+   "vol_3a_pct": 21.41,
+   "contrib_rischio_corr_pct": 24.2,
    "contrib_rischio_tgt_pct": 24.6,
-   "valore_quota": 0.1296755483,
+   "valore_quota": 0.1304975424,
    "costo_quota": 0.1328062185,
    "var_pct": {
-    "1": -1.49,
-    "3": -1.13,
-    "5": -1.82,
-    "21": -2.41
+    "1": 0.63,
+    "3": -1.95,
+    "5": -2.8,
+    "21": 0.41
    }
   },
   {
@@ -3551,22 +3560,22 @@
    "valuta": "CHF",
    "fonte_prezzi": "ZGLD.SW",
    "ter_pct": 0.4,
-   "peso_pct": 21.23,
+   "peso_pct": 20.89,
    "target_pct": 20.0,
-   "scostamento_pp": 1.23,
-   "rend_dal_carico_pct": 4.69,
-   "contributo_pp": 0.95,
-   "rend_3a_ann_pct": 21.28,
-   "vol_3a_pct": 19.71,
-   "contrib_rischio_corr_pct": 14.7,
+   "scostamento_pp": 0.89,
+   "rend_dal_carico_pct": 2.86,
+   "contributo_pp": 0.58,
+   "rend_3a_ann_pct": 20.55,
+   "vol_3a_pct": 19.72,
+   "contrib_rischio_corr_pct": 14.3,
    "contrib_rischio_tgt_pct": 13.5,
-   "valore_quota": 0.1405852037,
+   "valore_quota": 0.1381283983,
    "costo_quota": 0.1342854007,
    "var_pct": {
-    "1": 1.05,
-    "3": -0.48,
-    "5": -0.51,
-    "21": -0.74
+    "1": -1.75,
+    "3": -1.45,
+    "5": -2.51,
+    "21": -2.73
    }
   },
   {
@@ -3577,22 +3586,22 @@
    "valuta": "CHF",
    "fonte_prezzi": "FWRA.SW",
    "ter_pct": 0.15,
-   "peso_pct": 4.98,
+   "peso_pct": 4.97,
    "target_pct": 5.0,
-   "scostamento_pp": -0.02,
-   "rend_dal_carico_pct": -0.12,
-   "contributo_pp": -0.01,
-   "rend_3a_ann_pct": 14.29,
-   "vol_3a_pct": 15.54,
+   "scostamento_pp": -0.03,
+   "rend_dal_carico_pct": -0.51,
+   "contributo_pp": -0.03,
+   "rend_3a_ann_pct": 14.12,
+   "vol_3a_pct": 15.53,
    "contrib_rischio_corr_pct": 4.0,
    "contrib_rischio_tgt_pct": 4.0,
-   "valore_quota": 0.0329809291,
+   "valore_quota": 0.0328527865,
    "costo_quota": 0.0330216028,
    "var_pct": {
-    "1": -1.63,
-    "3": -1.87,
-    "5": -2.01,
-    "21": -3.22
+    "1": -0.39,
+    "3": -1.84,
+    "5": -2.99,
+    "21": -1.24
    }
   },
   {
@@ -3603,425 +3612,425 @@
    "valuta": "USD",
    "fonte_prezzi": "EMVL.L",
    "ter_pct": 0.4,
-   "peso_pct": 4.86,
+   "peso_pct": 4.91,
    "target_pct": 5.0,
-   "scostamento_pp": -0.14,
-   "rend_dal_carico_pct": -3.65,
-   "contributo_pp": -0.18,
-   "rend_3a_ann_pct": 24.75,
-   "vol_3a_pct": 22.84,
+   "scostamento_pp": -0.09,
+   "rend_dal_carico_pct": -2.92,
+   "contributo_pp": -0.15,
+   "rend_3a_ann_pct": 25.02,
+   "vol_3a_pct": 22.83,
    "contrib_rischio_corr_pct": 6.1,
    "contrib_rischio_tgt_pct": 6.2,
-   "valore_quota": 0.0322018406,
+   "valore_quota": 0.0324450399,
    "costo_quota": 0.0334220084,
    "var_pct": {
-    "1": -1.28,
-    "3": -1.36,
-    "5": -1.94,
-    "21": -4.07
+    "1": 0.76,
+    "3": -1.95,
+    "5": -3.18,
+    "21": -1.14
    }
   }
  ],
  "finestre_brevi": {
   "1": {
    "fonte": "reale",
-   "da": "2026-12-15",
-   "a": "2026-12-15",
-   "VITA 5M": -0.95,
-   "S&P 500 TR (CHF)": -1.19,
-   "MSCI World TR (CHF)": -0.98
+   "da": "2026-12-16",
+   "a": "2026-12-16",
+   "VITA 5M": -0.17,
+   "S&P 500 TR (CHF)": -0.02,
+   "MSCI World TR (CHF)": -0.21
   },
   "3": {
    "fonte": "reale",
-   "da": "2026-12-11",
-   "a": "2026-12-15",
-   "VITA 5M": -1.51,
-   "S&P 500 TR (CHF)": -0.96,
-   "MSCI World TR (CHF)": -0.96
+   "da": "2026-12-14",
+   "a": "2026-12-16",
+   "VITA 5M": -1.62,
+   "S&P 500 TR (CHF)": -2.15,
+   "MSCI World TR (CHF)": -2.14
   },
   "5": {
    "fonte": "reale",
-   "da": "2026-12-09",
-   "a": "2026-12-15",
-   "VITA 5M": -2.16,
-   "S&P 500 TR (CHF)": -1.91,
-   "MSCI World TR (CHF)": -1.99
+   "da": "2026-12-10",
+   "a": "2026-12-16",
+   "VITA 5M": -3.28,
+   "S&P 500 TR (CHF)": -2.99,
+   "MSCI World TR (CHF)": -3.23
   },
   "21": {
    "fonte": "pro forma",
-   "da": "2026-11-17",
-   "a": "2026-12-15",
-   "VITA 5M": -3.31,
-   "S&P 500 TR (CHF)": -3.95,
-   "MSCI World TR (CHF)": -3.48
+   "da": "2026-11-18",
+   "a": "2026-12-16",
+   "VITA 5M": -1.83,
+   "S&P 500 TR (CHF)": -1.93,
+   "MSCI World TR (CHF)": -1.7
   },
   "252": {
    "fonte": "pro forma",
-   "da": "2025-12-19",
-   "a": "2026-12-15",
-   "VITA 5M": 6.48,
-   "S&P 500 TR (CHF)": 12.27,
-   "MSCI World TR (CHF)": 12.47
+   "da": "2025-12-22",
+   "a": "2026-12-16",
+   "VITA 5M": 5.79,
+   "S&P 500 TR (CHF)": 12.11,
+   "MSCI World TR (CHF)": 12.01
   }
  },
  "capitale_chf": 3000000,
  "annuo_reale_pct": null,
  "annuo_bench_pct": null,
- "valore_quota": 0.6623550554,
+ "valore_quota": 0.6612223841,
  "costo_quota": 0.6636072597,
  "trading": {
   "finestre": {
    "3": {
-    "da": "2026-12-11",
-    "a": "2026-12-15",
+    "da": "2026-12-14",
+    "a": "2026-12-16",
     "VITA 5M": {
-     "rend_pct": -1.51,
-     "vol_pct": 7.02,
-     "sharpe": -18.12,
-     "max_dd_pct": -1.45,
-     "var95_1d_pct": 0.73,
+     "rend_pct": -1.62,
+     "vol_pct": 6.16,
+     "sharpe": -22.16,
+     "max_dd_pct": -1.11,
+     "var95_1d_pct": 0.64,
      "giorni_pos_pct": 0.0,
-     "miglior_pct": -0.06,
+     "miglior_pct": -0.17,
      "peggior_pct": -0.95,
-     "beta": 0.34,
-     "corr": 0.88
+     "beta": 0.74,
+     "corr": 0.84
     },
     "S&P 500 TR (CHF)": {
-     "rend_pct": -0.96,
-     "vol_pct": 20.87,
-     "sharpe": -3.8,
-     "max_dd_pct": -2.13,
-     "var95_1d_pct": 2.16,
-     "giorni_pos_pct": 33.0,
-     "miglior_pct": 1.2,
+     "rend_pct": -2.15,
+     "vol_pct": 9.83,
+     "sharpe": -18.46,
+     "max_dd_pct": -1.21,
+     "var95_1d_pct": 1.02,
+     "giorni_pos_pct": 0.0,
+     "miglior_pct": -0.02,
      "peggior_pct": -1.19,
-     "beta": 1.15,
-     "corr": 1.0
+     "beta": 1.38,
+     "corr": 0.99
     },
     "MSCI World TR (CHF)": {
-     "rend_pct": -0.96,
-     "vol_pct": 18.03,
-     "sharpe": -4.43,
-     "max_dd_pct": -1.94,
-     "var95_1d_pct": 1.87,
-     "giorni_pos_pct": 33.0,
-     "miglior_pct": 0.99,
+     "rend_pct": -2.14,
+     "vol_pct": 7.03,
+     "sharpe": -25.72,
+     "max_dd_pct": -1.19,
+     "var95_1d_pct": 0.73,
+     "giorni_pos_pct": 0.0,
+     "miglior_pct": -0.21,
      "peggior_pct": -0.98
     },
     "asset": {
      "WORLD": {
-      "rend_pct": -2.41,
-      "contrib_pp": -0.58,
-      "vol_pct": 9.39
+      "rend_pct": -2.93,
+      "contrib_pp": -0.71,
+      "vol_pct": 7.08
      },
      "IWMO": {
-      "rend_pct": -1.75,
-      "contrib_pp": -0.44,
-      "vol_pct": 13.81
+      "rend_pct": -0.1,
+      "contrib_pp": -0.03,
+      "vol_pct": 20.66
      },
      "EIMI": {
-      "rend_pct": -1.13,
-      "contrib_pp": -0.22,
-      "vol_pct": 25.62
+      "rend_pct": -1.95,
+      "contrib_pp": -0.39,
+      "vol_pct": 17.93
      },
      "ZGLD": {
-      "rend_pct": -0.48,
-      "contrib_pp": -0.1,
-      "vol_pct": 16.64
+      "rend_pct": -1.45,
+      "contrib_pp": -0.3,
+      "vol_pct": 22.52
      },
      "FWRA": {
-      "rend_pct": -1.87,
+      "rend_pct": -1.84,
       "contrib_pp": -0.09,
-      "vol_pct": 14.7
+      "vol_pct": 14.76
      },
      "EMVL": {
-      "rend_pct": -1.36,
-      "contrib_pp": -0.07,
-      "vol_pct": 24.9
+      "rend_pct": -1.95,
+      "contrib_pp": -0.1,
+      "vol_pct": 19.33
      }
     },
     "live_disponibile": true
    },
    "5": {
-    "da": "2026-12-09",
-    "a": "2026-12-15",
+    "da": "2026-12-10",
+    "a": "2026-12-16",
     "VITA 5M": {
-     "rend_pct": -2.16,
-     "vol_pct": 15.56,
-     "sharpe": -6.99,
-     "max_dd_pct": -3.11,
-     "var95_1d_pct": 1.61,
-     "giorni_pos_pct": 20.0,
-     "miglior_pct": 0.98,
+     "rend_pct": -3.28,
+     "vol_pct": 10.15,
+     "sharpe": -16.44,
+     "max_dd_pct": -1.68,
+     "var95_1d_pct": 1.05,
+     "giorni_pos_pct": 0.0,
+     "miglior_pct": -0.06,
      "peggior_pct": -1.63,
-     "beta": 0.65,
-     "corr": 0.92
+     "beta": 0.51,
+     "corr": 0.91
     },
     "S&P 500 TR (CHF)": {
-     "rend_pct": -1.91,
-     "vol_pct": 22.93,
-     "sharpe": -4.14,
-     "max_dd_pct": -2.97,
-     "var95_1d_pct": 2.38,
-     "giorni_pos_pct": 40.0,
+     "rend_pct": -2.99,
+     "vol_pct": 19.57,
+     "sharpe": -7.71,
+     "max_dd_pct": -2.15,
+     "var95_1d_pct": 2.03,
+     "giorni_pos_pct": 20.0,
      "miglior_pct": 1.2,
      "peggior_pct": -2.03,
-     "beta": 1.04,
-     "corr": 1.0
+     "beta": 1.08,
+     "corr": 0.99
     },
     "MSCI World TR (CHF)": {
-     "rend_pct": -1.99,
-     "vol_pct": 21.91,
-     "sharpe": -4.52,
-     "max_dd_pct": -3.03,
-     "var95_1d_pct": 2.27,
-     "giorni_pos_pct": 40.0,
-     "miglior_pct": 1.07,
+     "rend_pct": -3.23,
+     "vol_pct": 18.06,
+     "sharpe": -9.06,
+     "max_dd_pct": -2.14,
+     "var95_1d_pct": 1.87,
+     "giorni_pos_pct": 20.0,
+     "miglior_pct": 0.99,
      "peggior_pct": -2.09
     },
     "asset": {
      "WORLD": {
-      "rend_pct": -3.44,
-      "contrib_pp": -0.84,
-      "vol_pct": 14.94
+      "rend_pct": -4.91,
+      "contrib_pp": -1.18,
+      "vol_pct": 9.08
      },
      "IWMO": {
-      "rend_pct": -2.6,
-      "contrib_pp": -0.65,
-      "vol_pct": 21.34
+      "rend_pct": -2.77,
+      "contrib_pp": -0.7,
+      "vol_pct": 20.42
      },
      "EIMI": {
-      "rend_pct": -1.82,
-      "contrib_pp": -0.36,
-      "vol_pct": 28.68
+      "rend_pct": -2.8,
+      "contrib_pp": -0.55,
+      "vol_pct": 24.87
      },
      "ZGLD": {
-      "rend_pct": -0.51,
-      "contrib_pp": -0.11,
-      "vol_pct": 12.24
+      "rend_pct": -2.51,
+      "contrib_pp": -0.52,
+      "vol_pct": 16.17
      },
      "FWRA": {
-      "rend_pct": -2.01,
-      "contrib_pp": -0.1,
-      "vol_pct": 13.81
+      "rend_pct": -2.99,
+      "contrib_pp": -0.15,
+      "vol_pct": 10.61
      },
      "EMVL": {
-      "rend_pct": -1.94,
-      "contrib_pp": -0.09,
-      "vol_pct": 31.42
+      "rend_pct": -3.18,
+      "contrib_pp": -0.16,
+      "vol_pct": 26.04
      }
     },
     "live_disponibile": true
    },
    "7": {
-    "da": "2026-12-07",
-    "a": "2026-12-15",
+    "da": "2026-12-08",
+    "a": "2026-12-16",
     "VITA 5M": {
-     "rend_pct": -3.17,
-     "vol_pct": 13.92,
-     "sharpe": -8.26,
-     "max_dd_pct": -3.11,
-     "var95_1d_pct": 1.44,
+     "rend_pct": -2.23,
+     "vol_pct": 13.12,
+     "sharpe": -6.12,
+     "max_dd_pct": -3.28,
+     "var95_1d_pct": 1.36,
      "giorni_pos_pct": 29.0,
      "miglior_pct": 0.98,
      "peggior_pct": -1.63,
-     "beta": 0.68,
+     "beta": 0.66,
      "corr": 0.9
     },
     "S&P 500 TR (CHF)": {
-     "rend_pct": -3.45,
-     "vol_pct": 19.69,
-     "sharpe": -6.32,
-     "max_dd_pct": -2.97,
-     "var95_1d_pct": 2.04,
+     "rend_pct": -2.15,
+     "vol_pct": 18.85,
+     "sharpe": -4.05,
+     "max_dd_pct": -2.99,
+     "var95_1d_pct": 1.95,
      "giorni_pos_pct": 29.0,
      "miglior_pct": 1.2,
      "peggior_pct": -2.03,
-     "beta": 1.06,
+     "beta": 1.05,
      "corr": 0.99
     },
     "MSCI World TR (CHF)": {
-     "rend_pct": -3.31,
-     "vol_pct": 18.41,
-     "sharpe": -6.48,
-     "max_dd_pct": -3.03,
-     "var95_1d_pct": 1.91,
+     "rend_pct": -2.44,
+     "vol_pct": 17.93,
+     "sharpe": -4.88,
+     "max_dd_pct": -3.23,
+     "var95_1d_pct": 1.86,
      "giorni_pos_pct": 29.0,
      "miglior_pct": 1.07,
      "peggior_pct": -2.09
     },
     "asset": {
      "WORLD": {
-      "rend_pct": -4.72,
-      "contrib_pp": -1.14,
-      "vol_pct": 13.3
+      "rend_pct": -4.38,
+      "contrib_pp": -1.05,
+      "vol_pct": 12.84
      },
      "IWMO": {
-      "rend_pct": -4.03,
-      "contrib_pp": -1.01,
-      "vol_pct": 18.33
+      "rend_pct": -1.68,
+      "contrib_pp": -0.43,
+      "vol_pct": 19.86
      },
      "EIMI": {
-      "rend_pct": -3.7,
-      "contrib_pp": -0.72,
-      "vol_pct": 25.49
+      "rend_pct": -1.18,
+      "contrib_pp": -0.23,
+      "vol_pct": 24.17
      },
      "ZGLD": {
-      "rend_pct": 0.56,
-      "contrib_pp": 0.12,
-      "vol_pct": 11.35
+      "rend_pct": -1.5,
+      "contrib_pp": -0.31,
+      "vol_pct": 15.56
      },
      "FWRA": {
-      "rend_pct": -2.99,
-      "contrib_pp": -0.15,
-      "vol_pct": 13.22
+      "rend_pct": -2.15,
+      "contrib_pp": -0.11,
+      "vol_pct": 11.93
      },
      "EMVL": {
-      "rend_pct": -4.63,
-      "contrib_pp": -0.22,
-      "vol_pct": 28.18
+      "rend_pct": -1.62,
+      "contrib_pp": -0.08,
+      "vol_pct": 26.55
      }
     },
     "live_disponibile": true
    },
    "15": {
-    "da": "2026-11-25",
-    "a": "2026-12-15",
+    "da": "2026-11-26",
+    "a": "2026-12-16",
     "VITA 5M": {
-     "rend_pct": 2.91,
-     "vol_pct": 25.58,
-     "sharpe": 2.01,
-     "max_dd_pct": -3.78,
-     "var95_1d_pct": 2.65,
+     "rend_pct": 6.09,
+     "vol_pct": 21.04,
+     "sharpe": 4.82,
+     "max_dd_pct": -3.94,
+     "var95_1d_pct": 2.18,
      "giorni_pos_pct": 53.0,
      "miglior_pct": 3.3,
-     "peggior_pct": -3.16,
-     "beta": 1.06,
-     "corr": 0.93
+     "peggior_pct": -1.63,
+     "beta": 0.99,
+     "corr": 0.9
     },
     "S&P 500 TR (CHF)": {
-     "rend_pct": 0.12,
-     "vol_pct": 24.02,
-     "sharpe": 0.19,
-     "max_dd_pct": -3.98,
-     "var95_1d_pct": 2.49,
+     "rend_pct": 3.06,
+     "vol_pct": 20.42,
+     "sharpe": 2.58,
+     "max_dd_pct": -4.0,
+     "var95_1d_pct": 2.12,
      "giorni_pos_pct": 53.0,
      "miglior_pct": 2.74,
-     "peggior_pct": -2.87,
-     "beta": 1.07,
+     "peggior_pct": -2.03,
+     "beta": 1.06,
      "corr": 0.99
     },
     "MSCI World TR (CHF)": {
-     "rend_pct": 0.8,
-     "vol_pct": 22.32,
-     "sharpe": 0.7,
-     "max_dd_pct": -3.52,
-     "var95_1d_pct": 2.31,
+     "rend_pct": 3.26,
+     "vol_pct": 19.16,
+     "sharpe": 2.9,
+     "max_dd_pct": -3.71,
+     "var95_1d_pct": 1.99,
      "giorni_pos_pct": 53.0,
      "miglior_pct": 2.44,
-     "peggior_pct": -2.58
+     "peggior_pct": -2.09
     },
     "asset": {
      "WORLD": {
-      "rend_pct": -1.98,
-      "contrib_pp": -0.48,
-      "vol_pct": 20.0
+      "rend_pct": -0.95,
+      "contrib_pp": -0.23,
+      "vol_pct": 18.74
      },
      "IWMO": {
-      "rend_pct": 4.21,
-      "contrib_pp": 1.06,
-      "vol_pct": 28.9
+      "rend_pct": 9.05,
+      "contrib_pp": 2.3,
+      "vol_pct": 24.05
      },
      "EIMI": {
-      "rend_pct": 2.8,
-      "contrib_pp": 0.55,
-      "vol_pct": 34.59
+      "rend_pct": 7.55,
+      "contrib_pp": 1.49,
+      "vol_pct": 29.75
      },
      "ZGLD": {
-      "rend_pct": 7.72,
-      "contrib_pp": 1.64,
-      "vol_pct": 27.83
+      "rend_pct": 9.81,
+      "contrib_pp": 2.05,
+      "vol_pct": 23.56
      },
      "FWRA": {
-      "rend_pct": 1.91,
-      "contrib_pp": 0.1,
-      "vol_pct": 23.71
+      "rend_pct": 4.2,
+      "contrib_pp": 0.21,
+      "vol_pct": 20.7
      },
      "EMVL": {
-      "rend_pct": 1.18,
-      "contrib_pp": 0.06,
-      "vol_pct": 38.01
+      "rend_pct": 6.72,
+      "contrib_pp": 0.33,
+      "vol_pct": 32.27
      }
     },
     "live_disponibile": true
    },
    "30": {
-    "da": "2026-11-04",
-    "a": "2026-12-15",
+    "da": "2026-11-05",
+    "a": "2026-12-16",
     "VITA 5M": {
-     "rend_pct": -3.86,
-     "vol_pct": 29.67,
-     "sharpe": -0.97,
+     "rend_pct": -4.75,
+     "vol_pct": 29.62,
+     "sharpe": -1.24,
      "max_dd_pct": -10.9,
      "var95_1d_pct": 3.07,
-     "giorni_pos_pct": 40.0,
-     "miglior_pct": 3.91,
-     "peggior_pct": -4.28,
-     "beta": 1.14,
+     "giorni_pos_pct": 37.0,
+     "miglior_pct": 3.92,
+     "peggior_pct": -4.29,
+     "beta": 1.17,
      "corr": 0.91
     },
     "S&P 500 TR (CHF)": {
-     "rend_pct": -2.56,
-     "vol_pct": 25.7,
-     "sharpe": -0.72,
+     "rend_pct": -4.08,
+     "vol_pct": 25.23,
+     "sharpe": -1.26,
      "max_dd_pct": -7.83,
-     "var95_1d_pct": 2.66,
-     "giorni_pos_pct": 50.0,
+     "var95_1d_pct": 2.61,
+     "giorni_pos_pct": 47.0,
      "miglior_pct": 2.74,
      "peggior_pct": -3.32,
      "beta": 1.08,
      "corr": 0.99
     },
     "MSCI World TR (CHF)": {
-     "rend_pct": -1.92,
-     "vol_pct": 23.67,
-     "sharpe": -0.57,
+     "rend_pct": -3.62,
+     "vol_pct": 23.18,
+     "sharpe": -1.22,
      "max_dd_pct": -7.53,
-     "var95_1d_pct": 2.45,
-     "giorni_pos_pct": 47.0,
+     "var95_1d_pct": 2.4,
+     "giorni_pos_pct": 43.0,
      "miglior_pct": 2.44,
      "peggior_pct": -2.99
     },
     "asset": {
      "WORLD": {
-      "rend_pct": -7.0,
-      "contrib_pp": -1.7,
-      "vol_pct": 22.21
+      "rend_pct": -9.11,
+      "contrib_pp": -2.2,
+      "vol_pct": 21.72
      },
      "IWMO": {
-      "rend_pct": -5.17,
-      "contrib_pp": -1.3,
-      "vol_pct": 37.04
+      "rend_pct": -2.58,
+      "contrib_pp": -0.66,
+      "vol_pct": 36.94
      },
      "EIMI": {
-      "rend_pct": -2.51,
-      "contrib_pp": -0.49,
-      "vol_pct": 39.33
+      "rend_pct": -2.97,
+      "contrib_pp": -0.59,
+      "vol_pct": 39.23
      },
      "ZGLD": {
-      "rend_pct": -0.47,
-      "contrib_pp": -0.1,
-      "vol_pct": 33.71
+      "rend_pct": -4.66,
+      "contrib_pp": -0.97,
+      "vol_pct": 33.17
      },
      "FWRA": {
-      "rend_pct": -2.02,
-      "contrib_pp": -0.1,
-      "vol_pct": 27.12
+      "rend_pct": -3.29,
+      "contrib_pp": -0.16,
+      "vol_pct": 26.97
      },
      "EMVL": {
-      "rend_pct": -5.65,
+      "rend_pct": -5.51,
       "contrib_pp": -0.27,
-      "vol_pct": 41.23
+      "vol_pct": 41.26
      }
     },
     "live_disponibile": false
@@ -4029,100 +4038,100 @@
   },
   "medie_mobili": {
    "WORLD": {
-    "ultimo": 3.506,
-    "sma50": 3.7314,
-    "sma200": 3.7174,
-    "dist_sma50_pct": -6.04,
-    "dist_sma200_pct": -5.69,
-    "dist_max52s_pct": -10.42,
+    "ultimo": 3.475,
+    "sma50": 3.7238,
+    "sma200": 3.7171,
+    "dist_sma50_pct": -6.68,
+    "dist_sma200_pct": -6.51,
+    "dist_max52s_pct": -11.22,
     "trend": "misto",
     "incrocio": "golden cross",
     "valuta": "CHF"
    },
    "IWMO": {
-    "ultimo": 96.13,
-    "sma50": 105.2696,
-    "sma200": 110.2744,
-    "dist_sma50_pct": -8.68,
-    "dist_sma200_pct": -12.83,
-    "dist_max52s_pct": -22.95,
+    "ultimo": 96.46,
+    "sma50": 104.8144,
+    "sma200": 110.2751,
+    "dist_sma50_pct": -7.97,
+    "dist_sma200_pct": -12.53,
+    "dist_max52s_pct": -22.68,
     "trend": "ribassista",
     "incrocio": "death cross",
     "valuta": "USD"
    },
    "EIMI": {
-    "ultimo": 46.1,
-    "sma50": 49.7989,
-    "sma200": 52.1955,
-    "dist_sma50_pct": -7.43,
-    "dist_sma200_pct": -11.68,
-    "dist_max52s_pct": -20.64,
+    "ultimo": 46.05,
+    "sma50": 49.6153,
+    "sma200": 52.1878,
+    "dist_sma50_pct": -7.19,
+    "dist_sma200_pct": -11.76,
+    "dist_max52s_pct": -20.73,
     "trend": "ribassista",
     "incrocio": "death cross",
     "valuta": "USD"
    },
    "ZGLD": {
-    "ultimo": 949.9,
-    "sma50": 963.302,
-    "sma200": 1028.1875,
-    "dist_sma50_pct": -1.39,
-    "dist_sma200_pct": -7.61,
-    "dist_max52s_pct": -22.71,
+    "ultimo": 933.3,
+    "sma50": 961.684,
+    "sma200": 1026.904,
+    "dist_sma50_pct": -2.95,
+    "dist_sma200_pct": -9.12,
+    "dist_max52s_pct": -24.06,
     "trend": "ribassista",
     "incrocio": "death cross",
     "valuta": "CHF"
    },
    "FWRA": {
-    "ultimo": 7.464,
-    "sma50": 7.6684,
-    "sma200": 7.4025,
-    "dist_sma50_pct": -2.67,
-    "dist_sma200_pct": 0.83,
-    "dist_max52s_pct": -6.62,
+    "ultimo": 7.435,
+    "sma50": 7.6584,
+    "sma200": 7.4067,
+    "dist_sma50_pct": -2.92,
+    "dist_sma200_pct": 0.38,
+    "dist_max52s_pct": -6.98,
     "trend": "rialzista",
     "incrocio": "golden cross",
     "valuta": "CHF"
    },
    "EMVL": {
-    "ultimo": 83.38,
-    "sma50": 91.9866,
-    "sma200": 94.0076,
-    "dist_sma50_pct": -9.36,
-    "dist_sma200_pct": -11.31,
-    "dist_max52s_pct": -22.55,
+    "ultimo": 83.39,
+    "sma50": 91.5956,
+    "sma200": 94.0169,
+    "dist_sma50_pct": -8.96,
+    "dist_sma200_pct": -11.3,
+    "dist_max52s_pct": -22.54,
     "trend": "ribassista",
     "incrocio": "death cross",
     "valuta": "USD"
    },
    "VITA 5M (pesi correnti)": {
-    "ultimo": 159.3998,
-    "sma50": 166.3104,
-    "sma200": 168.8275,
-    "dist_sma50_pct": -4.16,
-    "dist_sma200_pct": -5.58,
-    "dist_max52s_pct": -12.15,
+    "ultimo": 159.1121,
+    "sma50": 165.8864,
+    "sma200": 168.8018,
+    "dist_sma50_pct": -4.08,
+    "dist_sma200_pct": -5.74,
+    "dist_max52s_pct": -12.33,
     "trend": "ribassista",
     "incrocio": "death cross",
     "valuta": "indice CHF"
    },
    "S&P 500 TR (CHF)": {
-    "ultimo": 6.5154,
-    "sma50": 6.7418,
-    "sma200": 6.4481,
-    "dist_sma50_pct": -3.36,
-    "dist_sma200_pct": 1.04,
-    "dist_max52s_pct": -7.33,
+    "ultimo": 6.5141,
+    "sma50": 6.7323,
+    "sma200": 6.4522,
+    "dist_sma50_pct": -3.24,
+    "dist_sma200_pct": 0.96,
+    "dist_max52s_pct": -7.35,
     "trend": "rialzista",
     "incrocio": "golden cross",
     "valuta": "CHF"
    },
    "MSCI World TR (CHF)": {
-    "ultimo": 115.8704,
-    "sma50": 119.0393,
-    "sma200": 114.4653,
-    "dist_sma50_pct": -2.66,
-    "dist_sma200_pct": 1.23,
-    "dist_max52s_pct": -6.17,
+    "ultimo": 115.6315,
+    "sma50": 118.9044,
+    "sma200": 114.5365,
+    "dist_sma50_pct": -2.75,
+    "dist_sma200_pct": 0.96,
+    "dist_max52s_pct": -6.37,
     "trend": "rialzista",
     "incrocio": "golden cross",
     "valuta": "CHF"
@@ -4131,7 +4140,7 @@
   "nota": "Finestre in sedute di borsa. Finché l'investimento reale non ha abbastanza sedute, il portafoglio è misurato a pesi correnti sui prezzi storici in CHF (pro forma). Medie mobili sul prezzo nella valuta di quotazione per gli ETF, in CHF per portafoglio e benchmark."
  },
  "costi": {
-  "ter_corrente_pct": 0.232,
+  "ter_corrente_pct": 0.231,
   "ter_obiettivo_pct": 0.229,
   "tranche": [
    {
@@ -4154,7 +4163,7 @@
  "allerte": [
   {
    "controllo": "Drawdown dal picco (TWR)",
-   "valore": -3.78,
+   "valore": -3.94,
    "soglia": -5.0,
    "unita": "%",
    "stato": "OK"
@@ -4168,21 +4177,21 @@
   },
   {
    "controllo": "Scostamento massimo dai pesi obiettivo",
-   "valore": 1.23,
+   "valore": 0.9,
    "soglia": 2.0,
    "unita": "pp",
    "stato": "OK"
   },
   {
    "controllo": "Oro (ZGLD) sul portafoglio",
-   "valore": 21.23,
+   "valore": 20.89,
    "soglia": 20.0,
    "unita": "%",
    "stato": "ALLERTA"
   },
   {
    "controllo": "Volatilità ex ante (pesi correnti)",
-   "valore": 15.49,
+   "valore": 15.53,
    "soglia": 18.0,
    "unita": "%",
    "stato": "OK"
@@ -4196,28 +4205,28 @@
   },
   {
    "controllo": "Rendimento reale vs cono dello studio base (z-score)",
-   "valore": -0.23,
+   "valore": -0.29,
    "soglia": 2.0,
    "unita": "σ",
    "stato": "OK"
   },
   {
    "controllo": "Extra-rendimento vs S&P 500 dall'inizio",
-   "valore": 1.12,
+   "valore": 0.97,
    "soglia": 0.0,
    "unita": "pp",
    "stato": "OK"
   },
   {
    "controllo": "Extra-rendimento vs MSCI World dall'inizio",
-   "valore": 0.19,
+   "valore": 0.22,
    "soglia": 0.0,
    "unita": "pp",
    "stato": "OK"
   },
   {
    "controllo": "Segnale copertura EMA 10 mesi (azionario vs media stimata a fine mese)",
-   "valore": -3.06,
+   "valore": -2.87,
    "soglia": -1.0,
    "unita": "%",
    "stato": "ALLERTA"
@@ -4225,27 +4234,27 @@
  ],
  "copertura": {
   "stato": {
-   "data": "2026-12-15",
-   "livello": 267.72,
+   "data": "2026-12-16",
+   "livello": 268.38,
    "ema_fine_mese_precedente": 278.07,
-   "ema_stimata_fine_mese": 276.19,
-   "dist_ema_prec_pct": -3.72,
-   "dist_ema_stimata_pct": -3.06,
-   "soglia_vendita": 273.43,
-   "soglia_rientro": 278.95,
+   "ema_stimata_fine_mese": 276.31,
+   "dist_ema_prec_pct": -3.48,
+   "dist_ema_stimata_pct": -2.87,
+   "soglia_vendita": 273.54,
+   "soglia_rientro": 279.07,
    "livello_chiusura_vendita": 274.68,
    "livello_chiusura_rientro": 281.47,
    "stato_regola": "COPERTO",
    "quota_venduta_pct": 75.0,
    "se_chiudesse_oggi": "RESTA COPERTO",
-   "variazione_necessaria_pct": 5.14,
+   "variazione_necessaria_pct": 4.88,
    "ultimo_controllo": "2026-11-30",
    "mese_in_corso": true,
    "prossimo_controllo": "2026-12-31",
-   "giorni_al_controllo": 12,
-   "frase": "Copertura attiva (75% dell'azionario in liquidità). Per il rientro serve un rialzo di +5,1% entro fine mese.",
+   "giorni_al_controllo": 11,
+   "frase": "Copertura attiva (75% dell'azionario in liquidità). Per il rientro serve un rialzo di +4,9% entro fine mese.",
    "avvertenza": "Prezzi di chiusura pubblici (Yahoo). Il segnale vale sulle chiusure ufficiali dell'ultima seduta del mese; confrontarle con le marcature della banca prima di eseguire.",
-   "calo_dal_massimo_12m_pct": -13.49,
+   "calo_dal_massimo_12m_pct": -13.28,
    "data_massimo_12m": "2026-10-06"
   },
   "regola": {
@@ -4257,7 +4266,7 @@
    "esecuzione": "prima seduta del mese successivo al controllo",
    "liquidita": "CHF al tasso guida BNS"
   },
-  "asof": "2026-12-15"
+  "asof": "2026-12-16"
  },
  "riconciliazione": [
   {
@@ -4472,19 +4481,19 @@
     "cagr_pct": 10.6,
     "vol_pct": 11.4,
     "max_dd_pct": -19.0,
-    "sedute": 16,
-    "atteso_pct": 0.64,
-    "reale_pct": -0.01,
-    "scostamento_pp": -0.65,
+    "sedute": 17,
+    "atteso_pct": 0.68,
+    "reale_pct": -0.18,
+    "scostamento_pp": -0.86,
     "banda1_pct": [
-     -2.21,
-     3.57
+     -2.26,
+     3.71
     ],
     "banda2_pct": [
-     -4.98,
-     6.59
+     -5.11,
+     6.82
     ],
-    "z": -0.23,
+    "z": -0.29,
     "stato": "OK",
     "principale": true
    },
@@ -4494,19 +4503,19 @@
     "cagr_pct": 6.9,
     "vol_pct": 12.4,
     "max_dd_pct": -45.2,
-    "sedute": 16,
-    "atteso_pct": 0.42,
-    "reale_pct": -0.01,
-    "scostamento_pp": -0.43,
+    "sedute": 17,
+    "atteso_pct": 0.45,
+    "reale_pct": -0.18,
+    "scostamento_pp": -0.63,
     "banda1_pct": [
-     -2.66,
-     3.61
+     -2.73,
+     3.74
     ],
     "banda2_pct": [
-     -5.66,
-     6.9
+     -5.82,
+     7.13
     ],
-    "z": -0.14,
+    "z": -0.2,
     "stato": "OK",
     "principale": false
    }
@@ -4530,7 +4539,8 @@
      100.52,
      100.56,
      100.6,
-     100.64
+     100.64,
+     100.68
     ],
     "p1_su": [
      100.0,
@@ -4549,7 +4559,8 @@
      103.16,
      103.3,
      103.44,
-     103.57
+     103.57,
+     103.71
     ],
     "p1_giu": [
      100.0,
@@ -4568,7 +4579,8 @@
      97.95,
      97.9,
      97.84,
-     97.79
+     97.79,
+     97.74
     ],
     "p2_su": [
      100.0,
@@ -4587,7 +4599,8 @@
      105.86,
      106.11,
      106.36,
-     106.59
+     106.59,
+     106.82
     ],
     "p2_giu": [
      100.0,
@@ -4606,7 +4619,8 @@
      95.45,
      95.3,
      95.16,
-     95.02
+     95.02,
+     94.89
     ]
    },
    "lungo": {
@@ -4627,7 +4641,8 @@
      100.34,
      100.37,
      100.4,
-     100.42
+     100.42,
+     100.45
     ],
     "p1_su": [
      100.0,
@@ -4646,7 +4661,8 @@
      103.21,
      103.35,
      103.48,
-     103.61
+     103.61,
+     103.74
     ],
     "p1_giu": [
      100.0,
@@ -4665,7 +4681,8 @@
      97.56,
      97.48,
      97.41,
-     97.34
+     97.34,
+     97.27
     ],
     "p2_su": [
      100.0,
@@ -4684,7 +4701,8 @@
      106.16,
      106.41,
      106.66,
-     106.9
+     106.9,
+     107.13
     ],
     "p2_giu": [
      100.0,
@@ -4703,7 +4721,8 @@
      94.85,
      94.67,
      94.5,
-     94.34
+     94.34,
+     94.18
     ]
    }
   },
@@ -4721,13 +4740,13 @@
   "benchmark": [
    {
     "nome": "S&P 500 TR (CHF)",
-    "extra_pp": 1.12,
+    "extra_pp": 0.97,
     "stato": "SOPRA",
-    "te_exante_pct": 9.97,
-    "banda1_pp": 2.51,
-    "z": 0.45,
-    "sedute_sopra_pct": 62.0,
-    "info_ratio_exante": 0.18,
+    "te_exante_pct": 9.96,
+    "banda1_pp": 2.59,
+    "z": 0.37,
+    "sedute_sopra_pct": 59.0,
+    "info_ratio_exante": 0.17,
     "serie_extra": [
      0.0,
      -1.59,
@@ -4745,17 +4764,18 @@
      1.7,
      0.44,
      0.88,
-     1.12
+     1.12,
+     0.97
     ]
    },
    {
     "nome": "MSCI World TR (CHF)",
-    "extra_pp": 0.19,
+    "extra_pp": 0.22,
     "stato": "SOPRA",
     "te_exante_pct": 9.06,
-    "banda1_pp": 2.28,
-    "z": 0.08,
-    "sedute_sopra_pct": 50.0,
+    "banda1_pp": 2.35,
+    "z": 0.1,
+    "sedute_sopra_pct": 53.0,
     "info_ratio_exante": 0.26,
     "serie_extra": [
      0.0,
@@ -4774,7 +4794,8 @@
      0.75,
      -0.31,
      0.15,
-     0.19
+     0.19,
+     0.22
     ]
    }
   ]

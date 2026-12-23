@@ -755,7 +755,7 @@
   ],
   [
    "2026-12-25",
-   184.37
+   184.92
   ]
  ],
  "base_currency": "EUR",
@@ -765,10 +765,10 @@
  "methodology": "Portafoglio a proporzioni costanti: 5 ETF UCITS ad accumulazione, base EUR, avviato il 26/06/2023 con un apporto unico di 1.000.000 EUR e pesi obiettivo 30% emergenti value, 22,5% mondo sviluppato, 22,5% momentum sviluppati, 20% oro fisico, 5% mondo intero. Ribilanciamento trimestrale il 26 di marzo, giugno, settembre e dicembre: 85 operazioni in 14 date, interamente autofinanziate (cassa residua 0,00 EUR) e senza alcun apporto o prelievo dopo l'avvio. Le quantita' giornaliere sono ricostruite dal registro movimenti esportato da Quantistik (portafoglio 175788332, export del 29/10/2026, sha256 2ed96123cb45); i prezzi EOD sono di fonte pubblica (Yahoo Finance) sulle linee di quotazione effettivamente detenute — ZGLD.SW, EMVL.L, IWMO.SW, IWDA.AS, FWRA.MI — convertiti in EUR ai cambi del giorno. A differenza dei due portafogli VITA questo NON e' buy & hold: i pesi tornano agli obiettivi ogni trimestre, quindi il confronto misura anche l'effetto del ribilanciamento e, essendo la base EUR e non CHF, l'effetto cambio.",
  "capitale_iniziale": 1000000.0,
  "metrics": {
-  "perf_total_pct": 94.45,
-  "cagr_pct": 20.97,
+  "perf_total_pct": 94.96,
+  "cagr_pct": 21.06,
   "vol_ann_pct": 14.53,
-  "sharpe": 1.36,
+  "sharpe": 1.37,
   "sortino": 1.27,
   "calmar": 1.27,
   "max_dd_pct": -16.55,
@@ -784,13 +784,13 @@
   "var95_1m_hist_pct": 4.41,
   "cvar95_1m_hist_pct": 5.44,
   "skew_monthly": -0.36,
-  "kurtosis_monthly": -0.05,
+  "kurtosis_monthly": -0.04,
   "rolling12_median_pct": 25.0,
   "rolling12_min_pct": 9.9,
   "rolling12_max_pct": 45.2,
   "rolling12_positive_pct": 100.0,
   "rolling12_n": 31,
-  "nav_last": 1944517.0
+  "nav_last": 1949605.0
  },
  "analitica": {
   "campione": {
@@ -805,10 +805,10 @@
    "n_prove_dsr": 6
   },
   "rendimento": {
-   "totale_pct": 94.45,
-   "cagr_pct": 20.97,
-   "media_ann_aritmetica_pct": 19.77,
-   "media_ann_geometrica_pct": 20.97,
+   "totale_pct": 94.96,
+   "cagr_pct": 21.06,
+   "media_ann_aritmetica_pct": 19.84,
+   "media_ann_geometrica_pct": 21.06,
    "miglior_giorno_pct": 4.31,
    "peggior_giorno_pct": -5.61,
    "miglior_settimana_pct": 4.1,
@@ -816,29 +816,29 @@
    "miglior_mese_pct": 8.61,
    "peggior_mese_pct": -7.33,
    "miglior_trimestre_pct": 17.99,
-   "peggior_trimestre_pct": -7.3,
-   "giorni_positivi_pct": 57.81,
-   "settimane_positive_pct": 67.03,
+   "peggior_trimestre_pct": -7.06,
+   "giorni_positivi_pct": 57.92,
+   "settimane_positive_pct": 67.58,
    "mesi_positivi_pct": 73.81,
    "trimestri_positivi_pct": 85.71,
    "guadagno_medio_giorno_pct": 0.63,
    "perdita_media_giorno_pct": -0.68,
    "rapporto_vincite_perdite": 0.93,
    "profit_factor": 1.28,
-   "gain_to_pain_mensile": 2.12,
-   "expectancy_giorno_pct": 0.0784,
+   "gain_to_pain_mensile": 2.13,
+   "expectancy_giorno_pct": 0.0787,
    "serie_positiva_max_gg": 8,
    "serie_negativa_max_gg": 7
   },
   "rischio": {
    "vol_ann_giornaliera_pct": 14.53,
    "vol_ann_settimanale_pct": 13.16,
-   "vol_ann_mensile_pct": 12.25,
+   "vol_ann_mensile_pct": 12.24,
    "vol_ewma_corrente_pct": 25.88,
-   "vol_30gg_corrente_pct": 30.13,
-   "vol_90gg_corrente_pct": 21.79,
-   "downside_deviation_pct": 15.6,
-   "semivarianza_ann_pct": 2.4336,
+   "vol_30gg_corrente_pct": 30.14,
+   "vol_90gg_corrente_pct": 21.8,
+   "downside_deviation_pct": 15.62,
+   "semivarianza_ann_pct": 2.4401,
    "max_drawdown_pct": -16.55,
    "max_dd_data": "2025-04-09",
    "ulcer_index_pct": 3.72,
@@ -861,37 +861,37 @@
    "common_sense_ratio": 1.51
   },
   "efficienza": {
-   "sharpe": 1.36,
+   "sharpe": 1.37,
    "sharpe_errore_std": 0.53,
    "sharpe_ic95_min": 0.32,
-   "sharpe_ic95_max": 2.4,
-   "psr_vs_zero_pct": 99.37,
-   "dsr_pct": 89.08,
+   "sharpe_ic95_max": 2.41,
+   "psr_vs_zero_pct": 99.39,
+   "dsr_pct": 89.25,
    "sortino": 1.27,
    "calmar": 1.27,
    "mar": 1.27,
    "sterling": 1.8,
    "burke": 0.73,
-   "martin_ulcer_ratio": 5.64,
-   "pain_ratio": 9.12,
+   "martin_ulcer_ratio": 5.66,
+   "pain_ratio": 9.16,
    "omega": 1.28,
    "kappa3": 2.37,
-   "recovery_factor": 5.71,
+   "recovery_factor": 5.74,
    "rendimento_per_unita_dd": 1.27
   },
   "distribuzione": {
    "asimmetria_giornaliera": -0.5,
    "curtosi_eccesso_giornaliera": 4.5,
-   "asimmetria_mensile": -0.34,
-   "curtosi_eccesso_mensile": -0.18,
-   "jarque_bera": 792.86,
+   "asimmetria_mensile": -0.35,
+   "curtosi_eccesso_mensile": -0.17,
+   "jarque_bera": 793.29,
    "jarque_bera_p": 0.0,
    "shapiro_p": 0.0,
    "normalita_rifiutata": true,
    "hurst": 0.59,
    "ljung_box": {
-    "Q": 13.29,
-    "p_value": 0.2079,
+    "Q": 13.31,
+    "p_value": 0.2069,
     "lags": 10,
     "acf1": -0.0372
    },
@@ -962,8 +962,8 @@
      38,
      52,
      86,
-     106,
-     136,
+     105,
+     137,
      132,
      92,
      62,
@@ -999,21 +999,21 @@
      2.87,
      5.57,
      10.09,
-     17.05,
-     26.86,
-     39.45,
-     54.04,
-     69.01,
-     82.19,
-     91.27,
-     94.51,
-     91.26,
-     82.17,
-     68.99,
-     54.01,
-     39.43,
-     26.84,
      17.04,
+     26.85,
+     39.44,
+     54.02,
+     69.0,
+     82.18,
+     91.26,
+     94.51,
+     91.27,
+     82.19,
+     69.01,
+     54.03,
+     39.45,
+     26.86,
+     17.05,
      10.09,
      5.57,
      2.87,
@@ -1025,24 +1025,24 @@
      0.01,
      0.0
     ],
-    "media_pct": 0.078,
+    "media_pct": 0.079,
     "sigma_pct": 0.915
    },
    "qq": [
     [
-     -2.905,
+     -2.904,
      -5.608
     ],
     [
-     -2.278,
+     -2.277,
      -3.679
     ],
     [
-     -2.069,
+     -2.068,
      -2.852
     ],
     [
-     -1.934,
+     -1.933,
      -2.579
     ],
     [
@@ -1050,7 +1050,7 @@
      -2.322
     ],
     [
-     -1.75,
+     -1.749,
      -2.208
     ],
     [
@@ -1098,7 +1098,7 @@
      -1.073
     ],
     [
-     -1.23,
+     -1.229,
      -1.057
     ],
     [
@@ -1110,11 +1110,11 @@
      -1.011
     ],
     [
-     -1.15,
+     -1.149,
      -0.989
     ],
     [
-     -1.125,
+     -1.124,
      -0.977
     ],
     [
@@ -1122,7 +1122,7 @@
      -0.955
     ],
     [
-     -1.078,
+     -1.077,
      -0.899
     ],
     [
@@ -1130,7 +1130,7 @@
      -0.87
     ],
     [
-     -1.034,
+     -1.033,
      -0.838
     ],
     [
@@ -1154,7 +1154,7 @@
      -0.73
     ],
     [
-     -0.915,
+     -0.914,
      -0.696
     ],
     [
@@ -1170,7 +1170,7 @@
      -0.648
     ],
     [
-     -0.844,
+     -0.843,
      -0.626
     ],
     [
@@ -1198,15 +1198,15 @@
      -0.537
     ],
     [
-     -0.732,
+     -0.731,
      -0.524
     ],
     [
-     -0.717,
+     -0.716,
      -0.516
     ],
     [
-     -0.702,
+     -0.701,
      -0.5
     ],
     [
@@ -1214,7 +1214,7 @@
      -0.488
     ],
     [
-     -0.673,
+     -0.672,
      -0.482
     ],
     [
@@ -1230,7 +1230,7 @@
      -0.445
     ],
     [
-     -0.617,
+     -0.616,
      -0.439
     ],
     [
@@ -1238,7 +1238,7 @@
      -0.426
     ],
     [
-     -0.59,
+     -0.589,
      -0.41
     ],
     [
@@ -1302,7 +1302,7 @@
      -0.267
     ],
     [
-     -0.391,
+     -0.39,
      -0.262
     ],
     [
@@ -1318,7 +1318,7 @@
      -0.249
     ],
     [
-     -0.345,
+     -0.344,
      -0.238
     ],
     [
@@ -1330,7 +1330,7 @@
      -0.221
     ],
     [
-     -0.311,
+     -0.31,
      -0.203
     ],
     [
@@ -1362,7 +1362,7 @@
      -0.132
     ],
     [
-     -0.223,
+     -0.222,
      -0.122
     ],
     [
@@ -1378,24 +1378,24 @@
      -0.091
     ],
     [
-     -0.18,
+     -0.179,
      -0.083
     ],
     [
      -0.169,
-     -0.075
+     -0.066
     ],
     [
      -0.158,
-     -0.051
+     -0.047
     ],
     [
      -0.148,
-     -0.041
+     -0.036
     ],
     [
      -0.137,
-     -0.033
+     -0.029
     ],
     [
      -0.127,
@@ -1403,7 +1403,7 @@
     ],
     [
      -0.116,
-     -0.011
+     -0.009
     ],
     [
      -0.106,
@@ -1418,48 +1418,48 @@
      0.01
     ],
     [
-     -0.075,
-     0.012
+     -0.074,
+     0.014
     ],
     [
      -0.064,
-     0.017
+     0.019
     ],
     [
      -0.054,
-     0.026
+     0.028
     ],
     [
-     -0.044,
-     0.034
+     -0.043,
+     0.035
     ],
     [
      -0.033,
-     0.041
+     0.046
     ],
     [
      -0.023,
-     0.047
-    ],
-    [
-     -0.013,
      0.048
     ],
     [
+     -0.012,
+     0.051
+    ],
+    [
      -0.002,
-     0.056
+     0.059
     ],
     [
      0.008,
-     0.063
+     0.064
     ],
     [
-     0.018,
-     0.074
+     0.019,
+     0.075
     ],
     [
-     0.028,
-     0.084
+     0.029,
+     0.085
     ],
     [
      0.039,
@@ -1467,31 +1467,31 @@
     ],
     [
      0.049,
-     0.09
+     0.094
     ],
     [
-     0.059,
+     0.06,
      0.098
     ],
     [
-     0.069,
-     0.113
+     0.07,
+     0.114
     ],
     [
      0.08,
-     0.116
+     0.119
     ],
     [
      0.09,
-     0.122
+     0.123
     ],
     [
      0.1,
-     0.124
+     0.125
     ],
     [
-     0.11,
-     0.131
+     0.111,
+     0.132
     ],
     [
      0.121,
@@ -1499,14 +1499,14 @@
     ],
     [
      0.131,
-     0.147
+     0.149
     ],
     [
-     0.141,
-     0.153
+     0.142,
+     0.155
     ],
     [
-     0.151,
+     0.152,
      0.158
     ],
     [
@@ -1515,10 +1515,10 @@
     ],
     [
      0.172,
-     0.172
+     0.179
     ],
     [
-     0.182,
+     0.183,
      0.189
     ],
     [
@@ -1530,7 +1530,7 @@
      0.202
     ],
     [
-     0.213,
+     0.214,
      0.207
     ],
     [
@@ -1542,7 +1542,7 @@
      0.216
     ],
     [
-     0.244,
+     0.245,
      0.225
     ],
     [
@@ -1550,7 +1550,7 @@
      0.23
     ],
     [
-     0.265,
+     0.266,
      0.238
     ],
     [
@@ -1558,7 +1558,7 @@
      0.248
     ],
     [
-     0.286,
+     0.287,
      0.256
     ],
     [
@@ -1566,7 +1566,7 @@
      0.264
     ],
     [
-     0.307,
+     0.308,
      0.273
     ],
     [
@@ -1578,7 +1578,7 @@
      0.284
     ],
     [
-     0.339,
+     0.34,
      0.286
     ],
     [
@@ -1590,11 +1590,11 @@
      0.297
     ],
     [
-     0.371,
+     0.372,
      0.304
     ],
     [
-     0.382,
+     0.383,
      0.311
     ],
     [
@@ -1626,7 +1626,7 @@
      0.371
     ],
     [
-     0.47,
+     0.471,
      0.378
     ],
     [
@@ -1638,7 +1638,7 @@
      0.392
     ],
     [
-     0.504,
+     0.505,
      0.403
     ],
     [
@@ -1646,7 +1646,7 @@
      0.409
     ],
     [
-     0.527,
+     0.528,
      0.416
     ],
     [
@@ -1654,7 +1654,7 @@
      0.427
     ],
     [
-     0.55,
+     0.551,
      0.438
     ],
     [
@@ -1682,7 +1682,7 @@
      0.492
     ],
     [
-     0.634,
+     0.635,
      0.497
     ],
     [
@@ -1690,7 +1690,7 @@
      0.506
     ],
     [
-     0.659,
+     0.66,
      0.514
     ],
     [
@@ -1702,15 +1702,15 @@
      0.537
     ],
     [
-     0.697,
+     0.698,
      0.546
     ],
     [
-     0.71,
+     0.711,
      0.554
     ],
     [
-     0.723,
+     0.724,
      0.572
     ],
     [
@@ -1722,7 +1722,7 @@
      0.591
     ],
     [
-     0.763,
+     0.764,
      0.622
     ],
     [
@@ -1750,7 +1750,7 @@
      0.671
     ],
     [
-     0.862,
+     0.863,
      0.691
     ],
     [
@@ -1758,7 +1758,7 @@
      0.703
     ],
     [
-     0.892,
+     0.893,
      0.707
     ],
     [
@@ -1778,7 +1778,7 @@
      0.75
     ],
     [
-     0.971,
+     0.972,
      0.761
     ],
     [
@@ -1834,7 +1834,7 @@
      0.996
     ],
     [
-     1.24,
+     1.241,
      1.002
     ],
     [
@@ -1902,7 +1902,7 @@
      1.728
     ],
     [
-     1.853,
+     1.854,
      1.787
     ],
     [
@@ -1910,11 +1910,11 @@
      1.938
     ],
     [
-     2.012,
+     2.013,
      2.122
     ],
     [
-     2.12,
+     2.121,
      2.259
     ],
     [
@@ -2024,7 +2024,7 @@
     "mediana_pct": 11.21,
     "p75_pct": 15.4,
     "max_pct": 35.61,
-    "corrente_pct": 30.46
+    "corrente_pct": 30.43
    },
    {
     "finestra_gg": 63,
@@ -2033,7 +2033,7 @@
     "mediana_pct": 12.09,
     "p75_pct": 16.61,
     "max_pct": 24.53,
-    "corrente_pct": 24.5
+    "corrente_pct": 24.51
    },
    {
     "finestra_gg": 126,
@@ -2042,7 +2042,7 @@
     "mediana_pct": 13.2,
     "p75_pct": 17.16,
     "max_pct": 21.07,
-    "corrente_pct": 20.57
+    "corrente_pct": 20.58
    },
    {
     "finestra_gg": 252,
@@ -2146,57 +2146,57 @@
    "componenti": [
     {
      "nome": "EMVL",
-     "peso_pct": 28.66,
-     "vol_singola_pct": 21.67,
-     "contrib_vol_pct": 5.44,
-     "quota_rischio_pct": 37.75,
-     "var95_componente_pct": 0.56,
+     "peso_pct": 28.97,
+     "vol_singola_pct": 21.66,
+     "contrib_vol_pct": 5.51,
+     "quota_rischio_pct": 38.24,
+     "var95_componente_pct": 0.57,
      "beta_al_portafoglio": 1.32
     },
     {
      "nome": "IWMO",
-     "peso_pct": 21.82,
-     "vol_singola_pct": 20.78,
-     "contrib_vol_pct": 3.92,
-     "quota_rischio_pct": 27.18,
-     "var95_componente_pct": 0.41,
-     "beta_al_portafoglio": 1.25
+     "peso_pct": 21.3,
+     "vol_singola_pct": 20.75,
+     "contrib_vol_pct": 3.81,
+     "quota_rischio_pct": 26.45,
+     "var95_componente_pct": 0.39,
+     "beta_al_portafoglio": 1.24
     },
     {
      "nome": "IWDA",
-     "peso_pct": 24.62,
-     "vol_singola_pct": 13.28,
-     "contrib_vol_pct": 2.57,
-     "quota_rischio_pct": 17.83,
-     "var95_componente_pct": 0.27,
+     "peso_pct": 24.08,
+     "vol_singola_pct": 13.24,
+     "contrib_vol_pct": 2.5,
+     "quota_rischio_pct": 17.38,
+     "var95_componente_pct": 0.26,
      "beta_al_portafoglio": 0.72
     },
     {
      "nome": "ZGLD",
-     "peso_pct": 19.49,
-     "vol_singola_pct": 19.3,
-     "contrib_vol_pct": 1.9,
-     "quota_rischio_pct": 13.16,
+     "peso_pct": 19.96,
+     "vol_singola_pct": 19.26,
+     "contrib_vol_pct": 1.97,
+     "quota_rischio_pct": 13.65,
      "var95_componente_pct": 0.2,
      "beta_al_portafoglio": 0.68
     },
     {
      "nome": "FWRA",
-     "peso_pct": 5.41,
-     "vol_singola_pct": 14.75,
-     "contrib_vol_pct": 0.59,
-     "quota_rischio_pct": 4.08,
+     "peso_pct": 5.69,
+     "vol_singola_pct": 14.49,
+     "contrib_vol_pct": 0.62,
+     "quota_rischio_pct": 4.28,
      "var95_componente_pct": 0.06,
-     "beta_al_portafoglio": 0.76
+     "beta_al_portafoglio": 0.75
     }
    ],
-   "vol_portafoglio_pct": 14.42,
-   "somma_vol_singole_pct": 18.57,
-   "beneficio_diversificazione_pct": 4.16,
+   "vol_portafoglio_pct": 14.4,
+   "somma_vol_singole_pct": 18.55,
+   "beneficio_diversificazione_pct": 4.15,
    "diversification_ratio": 1.29,
-   "hhi": 0.2313,
-   "n_equivalente_posizioni": 4.32,
-   "numero_effettivo_scommesse": 3.04,
+   "hhi": 0.2304,
+   "n_equivalente_posizioni": 4.34,
+   "numero_effettivo_scommesse": 2.99,
    "posizioni_n": 5
   },
   "stagionalita": [
@@ -2280,8 +2280,8 @@
    {
     "mese": "Dic",
     "n": 4,
-    "medio_pct": 1.34,
-    "mediano_pct": 1.02,
+    "medio_pct": 1.41,
+    "mediano_pct": 1.15,
     "positivi_pct": 100.0
    }
   ],
@@ -2340,7 +2340,7 @@
    },
    {
     "periodo": "2026 T4",
-    "ret_pct": -7.3
+    "ret_pct": -7.06
    }
   ],
   "regimi": {
@@ -2373,18 +2373,18 @@
      "regime": "vol alta (Q4)",
      "giorni": 219,
      "vol_media_pct": 22.05,
-     "rend_ann_pct": 5.59,
-     "giorni_positivi_pct": 52.05,
+     "rend_ann_pct": 5.89,
+     "giorni_positivi_pct": 52.51,
      "peggior_giorno_pct": -5.61
     }
    ],
    "mercato": [
     {
      "fase": "mercato su",
-     "giorni": 499,
-     "portafoglio_ann_pct": 126.83,
-     "benchmark_ann_pct": 143.61,
-     "cattura_pct": 88.31
+     "giorni": 498,
+     "portafoglio_ann_pct": 127.12,
+     "benchmark_ann_pct": 142.89,
+     "cattura_pct": 88.96
     },
     {
      "fase": "mercato giu",
@@ -2397,83 +2397,83 @@
   },
   "benchmark": {
    "MSCI World (EUR)": {
-    "beta": 0.84,
-    "alpha_ann_pct": 6.14,
+    "beta": 0.85,
+    "alpha_ann_pct": 6.6,
     "correlazione": 0.77,
-    "r_quadro": 0.59,
-    "tracking_error_pct": 9.53,
-    "information_ratio": 0.38,
-    "up_capture_pct": 79.49,
+    "r_quadro": 0.6,
+    "tracking_error_pct": 9.46,
+    "information_ratio": 0.44,
+    "up_capture_pct": 80.57,
     "down_capture_pct": 91.04,
-    "beta_up": 0.8,
+    "beta_up": 0.82,
     "beta_down": 0.87,
-    "batting_average_pct": 52.68,
-    "m2_ann_pct": 18.06,
-    "perf_bench_pct": 72.33,
-    "cagr_bench_pct": 16.86,
-    "vol_bench_pct": 13.27,
+    "batting_average_pct": 52.79,
+    "m2_ann_pct": 18.07,
+    "perf_bench_pct": 68.95,
+    "cagr_bench_pct": 16.2,
+    "vol_bench_pct": 13.23,
     "maxdd_bench_pct": -21.59,
-    "extra_rendimento_pct": 22.13,
+    "extra_rendimento_pct": 26.01,
     "oss_n": 896
    },
    "MSCI EM IMI (EUR)": {
     "beta": 0.64,
-    "alpha_ann_pct": 10.13,
+    "alpha_ann_pct": 9.9,
     "correlazione": 0.88,
     "r_quadro": 0.78,
-    "tracking_error_pct": 10.0,
-    "information_ratio": 0.47,
+    "tracking_error_pct": 9.96,
+    "information_ratio": 0.43,
     "up_capture_pct": 37.61,
-    "down_capture_pct": 79.67,
+    "down_capture_pct": 79.7,
     "beta_up": 0.65,
-    "beta_down": 0.71,
+    "beta_down": 0.72,
     "batting_average_pct": 52.12,
-    "m2_ann_pct": 27.3,
-    "perf_bench_pct": 59.26,
-    "cagr_bench_pct": 14.25,
-    "vol_bench_pct": 20.06,
+    "m2_ann_pct": 27.36,
+    "perf_bench_pct": 61.82,
+    "cagr_bench_pct": 14.77,
+    "vol_bench_pct": 20.04,
     "maxdd_bench_pct": -19.56,
-    "extra_rendimento_pct": 35.19,
+    "extra_rendimento_pct": 33.14,
     "oss_n": 896
    },
    "60/40 globale (EUR)": {
-    "beta": 1.25,
-    "alpha_ann_pct": 5.97,
-    "correlazione": 0.77,
+    "beta": 1.26,
+    "alpha_ann_pct": 6.42,
+    "correlazione": 0.78,
     "r_quadro": 0.6,
-    "tracking_error_pct": 9.47,
-    "information_ratio": 0.93,
-    "up_capture_pct": 150.72,
+    "tracking_error_pct": 9.44,
+    "information_ratio": 0.98,
+    "up_capture_pct": 152.46,
     "down_capture_pct": 109.32,
-    "beta_up": 1.23,
+    "beta_up": 1.25,
     "beta_down": 1.33,
-    "batting_average_pct": 53.68,
-    "m2_ann_pct": 12.2,
-    "perf_bench_pct": 45.75,
-    "cagr_bench_pct": 11.39,
-    "vol_bench_pct": 8.97,
+    "batting_average_pct": 53.79,
+    "m2_ann_pct": 12.21,
+    "perf_bench_pct": 43.86,
+    "cagr_bench_pct": 10.97,
+    "vol_bench_pct": 8.94,
     "maxdd_bench_pct": -14.56,
-    "extra_rendimento_pct": 48.7,
+    "extra_rendimento_pct": 51.1,
     "oss_n": 896
    },
    "Oro (EUR)": {
     "beta": 0.39,
-    "alpha_ann_pct": 12.15,
-    "correlazione": 0.51,
-    "r_quadro": 0.26,
-    "tracking_error_pct": 17.16,
-    "information_ratio": 0.01,
-    "up_capture_pct": 22.33,
-    "down_capture_pct": 60.98,
+    "alpha_ann_pct": 11.91,
+    "correlazione": 0.52,
+    "r_quadro": 0.27,
+    "tracking_error_pct": 17.13,
+    "information_ratio": -0.03,
+    "up_capture_pct": 22.34,
+    "down_capture_pct": 61.12,
     "beta_up": 0.34,
     "beta_down": 0.4,
-    "batting_average_pct": 51.45,
-    "m2_ann_pct": 26.24,
-    "perf_bench_pct": 88.23,
-    "cagr_bench_pct": 19.85,
-    "vol_bench_pct": 19.29,
+    "batting_average_pct": 51.34,
+    "m2_ann_pct": 26.29,
+    "perf_bench_pct": 93.28,
+    "cagr_bench_pct": 20.76,
+    "vol_bench_pct": 19.25,
     "maxdd_bench_pct": -31.7,
-    "extra_rendimento_pct": 6.22,
+    "extra_rendimento_pct": 1.68,
     "oss_n": 896
    }
   }
@@ -3190,7 +3190,7 @@
    ],
    [
     "2026-12-25",
-    30.13
+    30.14
    ]
   ],
   "vol_60gg": [
@@ -4546,7 +4546,7 @@
    ],
    [
     "2026-12-25",
-    21.79
+    21.8
    ]
   ],
   "vol_252gg": [
@@ -6444,7 +6444,7 @@
    ],
    [
     "2026-12-25",
-    -0.41
+    -0.39
    ]
   ],
   "sharpe_252gg": [
@@ -6974,7 +6974,7 @@
    ],
    [
     "2026-12-25",
-    0.85
+    0.87
    ]
   ],
   "sortino_252gg": [
@@ -7504,7 +7504,7 @@
    ],
    [
     "2026-12-25",
-    0.83
+    0.84
    ]
   ],
   "rolling12m": [
@@ -7630,7 +7630,7 @@
    ],
    [
     "2026-12",
-    15.28
+    15.58
    ]
   ],
   "rolling6m": [
@@ -7780,7 +7780,7 @@
    ],
    [
     "2026-12",
-    -5.61
+    -5.37
    ]
   ],
   "beta_126gg__MSCI World (EUR)": [
@@ -8414,7 +8414,7 @@
    ],
    [
     "2026-12-25",
-    1.16
+    1.2
    ]
   ],
   "corr_126gg__MSCI World (EUR)": [
@@ -9048,7 +9048,7 @@
    ],
    [
     "2026-12-25",
-    0.83
+    0.85
    ]
   ],
   "extra_cum__MSCI World (EUR)": [
@@ -9782,7 +9782,7 @@
    ],
    [
     "2026-12-25",
-    12.84
+    15.39
    ]
   ],
   "beta_126gg__MSCI EM IMI (EUR)": [
@@ -11050,7 +11050,7 @@
    ],
    [
     "2026-12-25",
-    0.95
+    0.96
    ]
   ],
   "extra_cum__MSCI EM IMI (EUR)": [
@@ -11784,7 +11784,7 @@
    ],
    [
     "2026-12-25",
-    22.09
+    20.48
    ]
   ],
   "beta_126gg__60/40 globale (EUR)": [
@@ -12418,7 +12418,7 @@
    ],
    [
     "2026-12-25",
-    1.65
+    1.7
    ]
   ],
   "corr_126gg__60/40 globale (EUR)": [
@@ -13052,7 +13052,7 @@
    ],
    [
     "2026-12-25",
-    0.83
+    0.84
    ]
   ],
   "extra_cum__60/40 globale (EUR)": [
@@ -13786,7 +13786,7 @@
    ],
    [
     "2026-12-25",
-    33.41
+    35.52
    ]
   ],
   "beta_126gg__Oro (EUR)": [
@@ -14420,7 +14420,7 @@
    ],
    [
     "2026-12-25",
-    0.59
+    0.6
    ]
   ],
   "corr_126gg__Oro (EUR)": [
@@ -15788,7 +15788,7 @@
    ],
    [
     "2026-12-25",
-    3.3
+    0.87
    ]
   ]
  },
@@ -16523,7 +16523,7 @@
   ],
   [
    "2026-12-25",
-   1944517.0
+   1949605.0
   ]
  ],
  "index_weekly": [
@@ -17257,7 +17257,7 @@
   ],
   [
    "2026-12-25",
-   194.45
+   194.96
   ]
  ],
  "bench_index_weekly": {
@@ -17992,7 +17992,7 @@
    ],
    [
     "2026-12-25",
-    172.33
+    168.95
    ]
   ],
   "MSCI EM IMI (EUR)": [
@@ -18726,7 +18726,7 @@
    ],
    [
     "2026-12-25",
-    159.26
+    161.82
    ]
   ],
   "60/40 globale (EUR)": [
@@ -19460,7 +19460,7 @@
    ],
    [
     "2026-12-25",
-    145.75
+    143.86
    ]
   ],
   "Oro (EUR)": [
@@ -20194,7 +20194,7 @@
    ],
    [
     "2026-12-25",
-    188.23
+    193.28
    ]
   ]
  },
@@ -20240,7 +20240,7 @@
   "2026-09": 2.15,
   "2026-10": -4.55,
   "2026-11": -3.42,
-  "2026-12": 0.56
+  "2026-12": 0.82
  },
  "monthly_matrix": {
   "2023": {
@@ -20294,8 +20294,8 @@
    "m09": 2.15,
    "m10": -4.55,
    "m11": -3.42,
-   "m12": 0.56,
-   "tot": 15.28
+   "m12": 0.82,
+   "tot": 15.58
   }
  },
  "annual": [
@@ -20322,7 +20322,7 @@
   },
   {
    "anno": "2026",
-   "ret_pct": 15.28,
+   "ret_pct": 15.58,
    "parziale": true,
    "da": "2026-01-01",
    "a": "2026-12-22"
@@ -20451,7 +20451,7 @@
   ],
   [
    "2026-12",
-   15.28
+   15.58
   ]
  ],
  "drawdown_weekly": [
@@ -21185,7 +21185,7 @@
   ],
   [
    "2026-12-25",
-   -9.54
+   -9.31
   ]
  ],
  "max_dd_date": "2025-04-09",
@@ -21210,27 +21210,27 @@
     1.0,
     0.72,
     0.22,
-    0.64
+    0.66
    ],
    [
     0.56,
     0.72,
     1.0,
-    0.18,
-    0.85
+    0.19,
+    0.88
    ],
    [
     0.28,
     0.22,
-    0.18,
+    0.19,
     1.0,
-    0.19
+    0.18
    ],
    [
     0.56,
-    0.64,
-    0.85,
-    0.19,
+    0.66,
+    0.88,
+    0.18,
     1.0
    ]
   ]
@@ -21248,29 +21248,29 @@
     0.56,
     0.72,
     1.0,
-    0.18,
-    0.85
+    0.19,
+    0.88
    ],
    "MSCI EM IMI (EUR)": [
     0.95,
-    0.7,
+    0.71,
     0.6,
-    0.3,
-    0.6
+    0.29,
+    0.61
    ],
    "60/40 globale (EUR)": [
     0.57,
     0.71,
     0.99,
-    0.19,
-    0.84
+    0.2,
+    0.87
    ],
    "Oro (EUR)": [
     0.28,
     0.22,
-    0.18,
+    0.19,
     1.0,
-    0.19
+    0.18
    ]
   }
  },
@@ -21284,15 +21284,15 @@
    "ccy": "EUR",
    "shares": 6951.315529,
    "cost_px": 37.8304,
-   "last_px": 80.1645,
-   "pl_pct": 111.91,
-   "pl_base_pct": 111.91,
-   "value_base": 557248.0,
+   "last_px": 81.258,
+   "pl_pct": 114.8,
+   "pl_base_pct": 114.8,
+   "value_base": 564850.0,
    "cost_base": 262971.0,
-   "contrib_pp": 36.15,
-   "weight_now_pct": 28.66,
+   "contrib_pp": 36.91,
+   "weight_now_pct": 28.97,
    "weight_cost_pct": 22.54,
-   "vol_ann_pct": 21.67,
+   "vol_ann_pct": 21.66,
    "max_dd_pct": -20.39,
    "realized_base": 67188.0,
    "target_pct": 30.0,
@@ -21307,15 +21307,15 @@
    "ccy": "EUR",
    "shares": 4541.291084,
    "cost_px": 62.5658,
-   "last_px": 93.4287,
-   "pl_pct": 49.33,
-   "pl_base_pct": 49.33,
-   "value_base": 424287.0,
+   "last_px": 91.4479,
+   "pl_pct": 46.16,
+   "pl_base_pct": 46.16,
+   "value_base": 415292.0,
    "cost_base": 284130.0,
-   "contrib_pp": 19.35,
-   "weight_now_pct": 21.82,
+   "contrib_pp": 18.45,
+   "weight_now_pct": 21.3,
    "weight_cost_pct": 24.35,
-   "vol_ann_pct": 20.78,
+   "vol_ann_pct": 20.75,
    "max_dd_pct": -23.4,
    "realized_base": 53301.0,
    "target_pct": 22.5,
@@ -21330,15 +21330,15 @@
    "ccy": "EUR",
    "shares": 3675.061696,
    "cost_px": 82.7591,
-   "last_px": 130.27,
-   "pl_pct": 57.41,
-   "pl_base_pct": 57.41,
-   "value_base": 478750.0,
+   "last_px": 127.72,
+   "pl_pct": 54.33,
+   "pl_base_pct": 54.33,
+   "value_base": 469379.0,
    "cost_base": 304145.0,
-   "contrib_pp": 18.08,
-   "weight_now_pct": 24.62,
+   "contrib_pp": 17.14,
+   "weight_now_pct": 24.08,
    "weight_cost_pct": 26.07,
-   "vol_ann_pct": 13.28,
+   "vol_ann_pct": 13.24,
    "max_dd_pct": -21.59,
    "realized_base": 6148.0,
    "target_pct": 22.5,
@@ -21353,15 +21353,15 @@
    "ccy": "EUR",
    "shares": 382.015752,
    "cost_px": 652.6122,
-   "last_px": 992.2924,
-   "pl_pct": 52.05,
-   "pl_base_pct": 52.05,
-   "value_base": 379071.0,
+   "last_px": 1018.893,
+   "pl_pct": 56.13,
+   "pl_base_pct": 56.13,
+   "value_base": 389233.0,
    "cost_base": 249308.0,
-   "contrib_pp": 16.92,
-   "weight_now_pct": 19.49,
+   "contrib_pp": 17.93,
+   "weight_now_pct": 19.96,
    "weight_cost_pct": 21.37,
-   "vol_ann_pct": 19.3,
+   "vol_ann_pct": 19.26,
    "max_dd_pct": -31.7,
    "realized_base": 39387.0,
    "target_pct": 20.0,
@@ -21376,15 +21376,15 @@
    "ccy": "EUR",
    "shares": 12612.157844,
    "cost_px": 5.2489,
-   "last_px": 8.338,
-   "pl_pct": 58.85,
-   "pl_base_pct": 58.85,
-   "value_base": 105160.0,
+   "last_px": 8.7892,
+   "pl_pct": 67.45,
+   "pl_base_pct": 67.45,
+   "value_base": 110851.0,
    "cost_base": 66200.0,
-   "contrib_pp": 3.97,
-   "weight_now_pct": 5.41,
+   "contrib_pp": 4.54,
+   "weight_now_pct": 5.69,
    "weight_cost_pct": 5.67,
-   "vol_ann_pct": 14.75,
+   "vol_ann_pct": 14.49,
    "max_dd_pct": -21.0,
    "realized_base": 730.0,
    "target_pct": 5.0,

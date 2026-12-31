@@ -1,6 +1,6 @@
 {
- "asof": "2026-12-30",
- "generato": "2026-12-31T14:45:43+00:00",
+ "asof": "2026-12-31",
+ "generato": "2026-12-31T21:20:56+00:00",
  "regola": {
   "media": "esponenziale a 10 mesi su chiusure di fine mese",
   "banda_pct": 1.0,
@@ -2828,7 +2828,8 @@
    "2026-12-24",
    "2026-12-28",
    "2026-12-29",
-   "2026-12-30"
+   "2026-12-30",
+   "2026-12-31"
   ],
   "VITA 5M senza copertura": [
    100.0,
@@ -5647,7 +5648,8 @@
    288.39,
    288.85,
    289.62,
-   289.14
+   289.14,
+   289.29
   ],
   "VITA 5M con copertura (EMA 10 mesi)": [
    100.0,
@@ -8466,7 +8468,8 @@
    252.43,
    252.45,
    252.46,
-   252.08
+   252.08,
+   252.12
   ],
   "S&P 500 TR (CHF)": [
    100.0,
@@ -11285,7 +11288,8 @@
    373.52,
    373.52,
    373.11,
-   372.47
+   372.47,
+   372.62
   ],
   "MSCI World TR (CHF)": [
    100.0,
@@ -14104,7 +14108,8 @@
    306.14,
    306.14,
    305.73,
-   305.53
+   305.53,
+   305.86
   ],
   "quota_venduta_pct": [
    0.0,
@@ -16903,6 +16908,7 @@
    0.0,
    0.0,
    0.0,
+   75.0,
    75.0,
    75.0,
    75.0,
@@ -19744,7 +19750,8 @@
    -9.99,
    -9.85,
    -9.61,
-   -9.76
+   -9.76,
+   -9.71
   ],
   "VITA 5M con copertura (EMA 10 mesi)": [
    0.0,
@@ -22563,7 +22570,8 @@
    -10.44,
    -10.43,
    -10.43,
-   -10.56
+   -10.56,
+   -10.55
   ],
   "S&P 500 TR (CHF)": [
    0.0,
@@ -25382,7 +25390,8 @@
    -1.54,
    -1.54,
    -1.65,
-   -1.82
+   -1.82,
+   -1.78
   ],
   "MSCI World TR (CHF)": [
    0.0,
@@ -28201,7 +28210,8 @@
    -1.02,
    -1.02,
    -1.15,
-   -1.21
+   -1.21,
+   -1.11
   ]
  },
  "mensile": [
@@ -29518,6 +29528,15 @@
    "dist_pct": -1.64,
    "evento": "VENDITA",
    "quota_venduta_pct": 75.0
+  },
+  {
+   "mese": "2026-12",
+   "data": "2026-12-31",
+   "chiusura": 280.75,
+   "ema": 278.56,
+   "dist_pct": 0.79,
+   "evento": "—",
+   "quota_venduta_pct": 75.0
   }
  ],
  "fasi": [
@@ -29566,15 +29585,15 @@
   {
    "da": "2026-12-01",
    "a": null,
-   "sedute": 21,
-   "rend_senza_pct": 0.98,
-   "rend_con_pct": 0.33
+   "sedute": 22,
+   "rend_senza_pct": 1.03,
+   "rend_con_pct": 0.34
   }
  ],
  "metriche": {
   "Dal 2016": {
    "VITA 5M senza copertura": {
-    "rend_pct": 189.14,
+    "rend_pct": 189.29,
     "cagr_pct": 9.97,
     "vol_pct": 13.88,
     "max_dd_pct": -26.83,
@@ -29582,15 +29601,15 @@
     "calmar": 0.37
    },
    "VITA 5M con copertura (EMA 10 mesi)": {
-    "rend_pct": 152.08,
-    "cagr_pct": 8.63,
+    "rend_pct": 152.12,
+    "cagr_pct": 8.62,
     "vol_pct": 11.45,
     "max_dd_pct": -17.36,
     "sharpe": 0.75,
     "calmar": 0.5
    },
    "S&P 500 TR (CHF)": {
-    "rend_pct": 272.47,
+    "rend_pct": 272.62,
     "cagr_pct": 12.49,
     "vol_pct": 17.7,
     "max_dd_pct": -33.76,
@@ -29598,8 +29617,8 @@
     "calmar": 0.37
    },
    "MSCI World TR (CHF)": {
-    "rend_pct": 205.53,
-    "cagr_pct": 10.51,
+    "rend_pct": 205.86,
+    "cagr_pct": 10.52,
     "vol_pct": 17.39,
     "max_dd_pct": -33.93,
     "sharpe": 0.6,
@@ -29608,7 +29627,7 @@
   },
   "Dal 2020": {
    "VITA 5M senza copertura": {
-    "rend_pct": 89.64,
+    "rend_pct": 89.74,
     "cagr_pct": 9.41,
     "vol_pct": 15.8,
     "max_dd_pct": -26.83,
@@ -29616,7 +29635,7 @@
     "calmar": 0.35
    },
    "VITA 5M con copertura (EMA 10 mesi)": {
-    "rend_pct": 76.15,
+    "rend_pct": 76.17,
     "cagr_pct": 8.28,
     "vol_pct": 12.83,
     "max_dd_pct": -17.36,
@@ -29624,17 +29643,17 @@
     "calmar": 0.48
    },
    "S&P 500 TR (CHF)": {
-    "rend_pct": 121.76,
+    "rend_pct": 121.85,
     "cagr_pct": 11.84,
-    "vol_pct": 19.6,
+    "vol_pct": 19.59,
     "max_dd_pct": -33.76,
     "sharpe": 0.6,
     "calmar": 0.35
    },
    "MSCI World TR (CHF)": {
-    "rend_pct": 98.95,
-    "cagr_pct": 10.15,
-    "vol_pct": 19.24,
+    "rend_pct": 99.17,
+    "cagr_pct": 10.16,
+    "vol_pct": 19.23,
     "max_dd_pct": -33.93,
     "sharpe": 0.53,
     "calmar": 0.3
@@ -29642,33 +29661,33 @@
   },
   "Ultimi 3 anni": {
    "VITA 5M senza copertura": {
-    "rend_pct": 63.88,
+    "rend_pct": 63.96,
     "cagr_pct": 17.62,
-    "vol_pct": 15.59,
+    "vol_pct": 15.58,
     "max_dd_pct": -17.36,
     "sharpe": 1.13,
-    "calmar": 1.02
+    "calmar": 1.01
    },
    "VITA 5M con copertura (EMA 10 mesi)": {
-    "rend_pct": 55.81,
-    "cagr_pct": 15.68,
-    "vol_pct": 15.28,
+    "rend_pct": 55.83,
+    "cagr_pct": 15.67,
+    "vol_pct": 15.27,
     "max_dd_pct": -17.36,
     "sharpe": 1.03,
     "calmar": 0.9
    },
    "S&P 500 TR (CHF)": {
-    "rend_pct": 64.78,
-    "cagr_pct": 17.83,
-    "vol_pct": 16.92,
+    "rend_pct": 64.85,
+    "cagr_pct": 17.82,
+    "vol_pct": 16.91,
     "max_dd_pct": -23.95,
     "sharpe": 1.05,
     "calmar": 0.74
    },
    "MSCI World TR (CHF)": {
-    "rend_pct": 60.96,
-    "cagr_pct": 16.93,
-    "vol_pct": 16.29,
+    "rend_pct": 61.13,
+    "cagr_pct": 16.94,
+    "vol_pct": 16.28,
     "max_dd_pct": -22.57,
     "sharpe": 1.04,
     "calmar": 0.75
@@ -29676,32 +29695,32 @@
   },
   "Ultimi 12 mesi": {
    "VITA 5M senza copertura": {
-    "rend_pct": 8.51,
-    "cagr_pct": 8.37,
+    "rend_pct": 8.54,
+    "cagr_pct": 8.4,
     "vol_pct": 18.81,
     "max_dd_pct": -17.36,
     "sharpe": 0.45,
     "calmar": 0.48
    },
    "VITA 5M con copertura (EMA 10 mesi)": {
-    "rend_pct": 7.54,
-    "cagr_pct": 7.42,
+    "rend_pct": 7.53,
+    "cagr_pct": 7.41,
     "vol_pct": 18.38,
     "max_dd_pct": -17.36,
     "sharpe": 0.4,
     "calmar": 0.43
    },
    "S&P 500 TR (CHF)": {
-    "rend_pct": 18.24,
-    "cagr_pct": 17.93,
+    "rend_pct": 18.11,
+    "cagr_pct": 17.8,
     "vol_pct": 15.68,
     "max_dd_pct": -10.1,
     "sharpe": 1.14,
-    "calmar": 1.78
+    "calmar": 1.76
    },
    "MSCI World TR (CHF)": {
-    "rend_pct": 17.68,
-    "cagr_pct": 17.38,
+    "rend_pct": 17.66,
+    "cagr_pct": 17.36,
     "vol_pct": 15.28,
     "max_dd_pct": -9.32,
     "sharpe": 1.14,
@@ -29710,61 +29729,61 @@
   },
   "Da inizio anno": {
    "VITA 5M senza copertura": {
-    "rend_pct": 8.36,
-    "cagr_pct": 8.3,
-    "vol_pct": 18.89,
+    "rend_pct": 8.42,
+    "cagr_pct": 8.31,
+    "vol_pct": 18.85,
     "max_dd_pct": -17.36,
     "sharpe": 0.44,
     "calmar": 0.48
    },
    "VITA 5M con copertura (EMA 10 mesi)": {
-    "rend_pct": 7.4,
-    "cagr_pct": 7.34,
-    "vol_pct": 18.45,
+    "rend_pct": 7.41,
+    "cagr_pct": 7.32,
+    "vol_pct": 18.42,
     "max_dd_pct": -17.36,
     "sharpe": 0.4,
     "calmar": 0.42
    },
    "S&P 500 TR (CHF)": {
-    "rend_pct": 18.82,
-    "cagr_pct": 18.66,
-    "vol_pct": 15.72,
+    "rend_pct": 18.86,
+    "cagr_pct": 18.62,
+    "vol_pct": 15.69,
     "max_dd_pct": -10.1,
     "sharpe": 1.19,
-    "calmar": 1.85
+    "calmar": 1.84
    },
    "MSCI World TR (CHF)": {
-    "rend_pct": 17.81,
-    "cagr_pct": 17.66,
-    "vol_pct": 15.34,
+    "rend_pct": 17.93,
+    "cagr_pct": 17.71,
+    "vol_pct": 15.31,
     "max_dd_pct": -9.32,
-    "sharpe": 1.15,
-    "calmar": 1.89
+    "sharpe": 1.16,
+    "calmar": 1.9
    }
   }
  },
  "stato": {
-  "data": "2026-12-30",
-  "livello": 280.58,
+  "data": "2026-12-31",
+  "livello": 280.75,
   "ema_fine_mese_precedente": 278.07,
-  "ema_stimata_fine_mese": 278.52,
-  "dist_ema_prec_pct": 0.9,
-  "dist_ema_stimata_pct": 0.74,
-  "soglia_vendita": 275.74,
-  "soglia_rientro": 281.31,
+  "ema_stimata_fine_mese": 278.56,
+  "dist_ema_prec_pct": 0.96,
+  "dist_ema_stimata_pct": 0.79,
+  "soglia_vendita": 275.77,
+  "soglia_rientro": 281.34,
   "livello_chiusura_vendita": 274.68,
   "livello_chiusura_rientro": 281.47,
   "stato_regola": "COPERTO",
   "quota_venduta_pct": 75.0,
   "se_chiudesse_oggi": "RESTA COPERTO",
-  "variazione_necessaria_pct": 0.32,
+  "variazione_necessaria_pct": 0.26,
   "ultimo_controllo": "2026-11-30",
-  "mese_in_corso": true,
+  "mese_in_corso": false,
   "prossimo_controllo": "2026-12-31",
-  "giorni_al_controllo": 1,
+  "giorni_al_controllo": 0,
   "frase": "Copertura attiva (75% dell'azionario in liquidità). Per il rientro serve un rialzo di +0,3% entro fine mese.",
   "avvertenza": "Prezzi di chiusura pubblici (Yahoo). Il segnale vale sulle chiusure ufficiali dell'ultima seduta del mese; confrontarle con le marcature della banca prima di eseguire.",
-  "calo_dal_massimo_12m_pct": -9.34,
+  "calo_dal_massimo_12m_pct": -9.29,
   "data_massimo_12m": "2026-10-06"
  },
  "fonti": {

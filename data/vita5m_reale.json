@@ -4,7 +4,7 @@
  "base_currency": "CHF",
  "inception": "2026-11-23",
  "asof": "2026-12-30",
- "generato": "2026-12-31T21:20:59+00:00",
+ "generato": "2027-01-01T02:05:24+00:00",
  "nota_privacy": "Importi in CHF calcolati dal capitale del programma (CHF 3.000.000) e dalle quote d'acquisto riconciliate con le contabili Raiffeisen. La pagina è raggiungibile da chiunque abbia il link.",
  "programma_investito_pct": 66.36,
  "tranches": [
@@ -4299,7 +4299,7 @@
   },
   {
    "controllo": "Segnale copertura EMA 10 mesi (azionario vs media stimata a fine mese)",
-   "valore": 0.79,
+   "valore": 0.74,
    "soglia": -1.0,
    "unita": "%",
    "stato": "ALLERTA"
@@ -4307,27 +4307,27 @@
  ],
  "copertura": {
   "stato": {
-   "data": "2026-12-31",
-   "livello": 280.75,
+   "data": "2026-12-30",
+   "livello": 280.58,
    "ema_fine_mese_precedente": 278.07,
-   "ema_stimata_fine_mese": 278.56,
-   "dist_ema_prec_pct": 0.96,
-   "dist_ema_stimata_pct": 0.79,
-   "soglia_vendita": 275.77,
-   "soglia_rientro": 281.34,
+   "ema_stimata_fine_mese": 278.52,
+   "dist_ema_prec_pct": 0.9,
+   "dist_ema_stimata_pct": 0.74,
+   "soglia_vendita": 275.74,
+   "soglia_rientro": 281.31,
    "livello_chiusura_vendita": 274.68,
    "livello_chiusura_rientro": 281.47,
    "stato_regola": "COPERTO",
    "quota_venduta_pct": 75.0,
    "se_chiudesse_oggi": "RESTA COPERTO",
-   "variazione_necessaria_pct": 0.26,
+   "variazione_necessaria_pct": 0.32,
    "ultimo_controllo": "2026-11-30",
-   "mese_in_corso": false,
+   "mese_in_corso": true,
    "prossimo_controllo": "2026-12-31",
-   "giorni_al_controllo": 0,
+   "giorni_al_controllo": 1,
    "frase": "Copertura attiva (75% dell'azionario in liquidità). Per il rientro serve un rialzo di +0,3% entro fine mese.",
    "avvertenza": "Prezzi di chiusura pubblici (Yahoo). Il segnale vale sulle chiusure ufficiali dell'ultima seduta del mese; confrontarle con le marcature della banca prima di eseguire.",
-   "calo_dal_massimo_12m_pct": -9.29,
+   "calo_dal_massimo_12m_pct": -9.34,
    "data_massimo_12m": "2026-10-06"
   },
   "regola": {
@@ -4339,7 +4339,7 @@
    "esecuzione": "prima seduta del mese successivo al controllo",
    "liquidita": "CHF al tasso guida BNS"
   },
-  "asof": "2026-12-31"
+  "asof": "2026-12-30"
  },
  "riconciliazione": [
   {
@@ -5114,8 +5114,7 @@
   "MSCI World TR (CHF)": "IWDA.L"
  },
  "note": [
-  "WORLD: storico pre-quotazione: MSCI World in USD come proxy della classe CHF-hedged (IWDA.L) fino al 2024-03-12",
-  "Chiusura del 31.12.2026 non ancora disponibile (EIMI, FWRA, IWMO, WORLD, ZGLD): dati al 30.12.2026."
+  "WORLD: storico pre-quotazione: MSCI World in USD come proxy della classe CHF-hedged (IWDA.L) fino al 2024-03-12"
  ],
  "disclaimer": "Report di monitoraggio interno. Non è consulenza finanziaria. Prezzi EOD pubblici, ancorati alle marcature dell'e-banking; carichi netti da contabile (tassa di bollo inclusa), fiscalità esclusa. Le performance passate non sono indicative di quelle future."
 }
